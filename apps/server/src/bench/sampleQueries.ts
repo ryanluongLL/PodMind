@@ -52,7 +52,8 @@ async function main(): Promise<void> {
   }
 
   const corpus = await readCorpus()
-  const sample = samplePassages(corpus, PER_FEED, SEED) as CorpusPassage[]
+  const result = samplePassages(corpus, PER_FEED, SEED)
+  const sample = result.sample as CorpusPassage[]
 
   await writeFile(QUERIES_FILE, JSON.stringify(templateFor(sample, SEED, PER_FEED), null, 2) + "\n")
   await writeFile(LABEL_SHEET_FILE, labelSheet(sample))
@@ -63,7 +64,8 @@ async function main(): Promise<void> {
   }
   console.log(`Sampled ${sample.length} passages (seed ${SEED}):`)
   for (const [feed, count] of byFeed) {
-    console.log(`  ${feed}: ${count}`)
+    const skipped = result.skippedBoilerplate.get(feed) ?? 0
+    console.log(`  ${feed}: ${count} (${skipped} passages left out as ads or repeated intros)`)
   }
   console.log(`Read:  ${path.relative(SERVER_ROOT, LABEL_SHEET_FILE)}`)
   console.log(`Fill:  ${path.relative(SERVER_ROOT, QUERIES_FILE)}`)

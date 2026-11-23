@@ -2,11 +2,14 @@ import { describe, it, expect } from "vitest"
 import type { Passage } from "./corpus.js"
 import {
   MIN_SAMPLE_WORDS,
+  boilerplateShare,
   contentWords,
+  findBoilerplate,
   overlapWith,
   queryIdFor,
   samplePassages,
   seededRandom,
+  shingleHashes,
   shuffle,
   templateFor,
   validateQuerySet,
@@ -17,7 +20,14 @@ function words(count: number, label = "w"): string {
   return Array.from({ length: count }, (_, i) => `${label}${i}`).join(" ")
 }
 
-function passage(id: string, feed: string, episodeId: string, text = words(MIN_SAMPLE_WORDS)): Passage {
+/// Each passage gets its own words by default, so test passages never look
+/// like boilerplate repeated across episodes
+function passage(
+  id: string,
+  feed: string,
+  episodeId: string,
+  text = words(MIN_SAMPLE_WORDS, `${id}x`)
+): Passage {
   return { id, feed, episodeId, start: 0, end: 10, text }
 }
 
@@ -66,7 +76,7 @@ describe("shuffle", () => {
 
 describe("samplePassages", () => {
   it("takes the same number from every feed, at most one per episode", () => {
-    const sample = samplePassages(corpus(), 3, 99)
+    const sample = samplePassages(corpus(), 3, 99).sample
     expect(sample.filter((p) => p.feed === "big")).toHaveLength(3)
     expect(sample.filter((p) => p.feed === "small")).toHaveLength(3)
     const episodes = sample.map((p) => p.episodeId)
@@ -74,13 +84,13 @@ describe("samplePassages", () => {
   })
 
   it("is repeatable with the same seed and changes with another", () => {
-    const ids = (seed: number) => samplePassages(corpus(), 3, seed).map((p) => p.id)
+    const ids = (seed: number) => samplePassages(corpus(), 3, seed).sample.map((p) => p.id)
     expect(ids(5)).toEqual(ids(5))
     expect(ids(5)).not.toEqual(ids(6))
   })
 
   it("takes what it can when a feed has fewer episodes than asked", () => {
-    const sample = samplePassages(corpus(), 8, 1)
+    const sample = samplePassages(corpus(), 8, 1).sample
     expect(sample.filter((p) => p.feed === "big")).toHaveLength(8)
     expect(sample.filter((p) => p.feed === "small")).toHaveLength(4)
   })
@@ -88,7 +98,50 @@ describe("samplePassages", () => {
   it("skips passages too short to search for", () => {
     const short = passage("short", "only", "ep-1", words(MIN_SAMPLE_WORDS - 1))
     const long = passage("long", "only", "ep-2")
-    expect(samplePassages([short, long], 5, 3).map((p) => p.id)).toEqual(["long"])
+    expect(samplePassages([short, long], 5, 3).sample.map((p) => p.id)).toEqual(["long"])
+  })
+})
+
+describe("boilerplate", () => {
+  const AD = "this show is sponsored by acme get twenty percent off with code pod today"
+  const OUTRO = "and that is the latest from our newsletter subscribe for free at our site"
+
+  /// Six episodes that each open with a unique story and end with the same ad and outro
+  function episodes(): Passage[] {
+    const all: Passage[] = []
+    for (let e = 0; e < 6; e++) {
+      all.push(passage(`n-${e}-0`, "news", `n-${e}`, words(MIN_SAMPLE_WORDS, `story${e}x`)))
+      all.push(passage(`n-${e}-1`, "news", `n-${e}`, `${AD} ${OUTRO} ${words(15, `tail${e}x`)}`))
+    }
+    return all
+  }
+
+  it("makes one hash per run of words, and none for short text", () => {
+    expect(shingleHashes("one two three four", 2)).toHaveLength(3)
+    expect(shingleHashes("one two", 3)).toEqual([])
+    expect(shingleHashes("One, two!", 2)).toEqual(shingleHashes("one two", 2))
+  })
+
+  it("finds runs of words repeated across enough episodes", () => {
+    const boilerplate = findBoilerplate(episodes(), 5)
+    expect(boilerplateShare(AD, boilerplate)).toBe(1)
+    expect(boilerplateShare(words(MIN_SAMPLE_WORDS, "story0x"), boilerplate)).toBe(0)
+    expect(findBoilerplate(episodes(), 7).size).toBe(0)
+  })
+
+  it("counts a phrase once per episode, however often that episode repeats it", () => {
+    const repeatedInOne = [0, 1, 2, 3, 4, 5].map((i) => passage(`r-${i}`, "news", "same-episode", AD))
+    expect(findBoilerplate(repeatedInOne, 2).size).toBe(0)
+  })
+
+  it("scores text too short for a shingle as not boilerplate", () => {
+    expect(boilerplateShare("hi there", new Set([1, 2, 3]))).toBe(0)
+  })
+
+  it("never samples a passage that is mostly ads and outros", () => {
+    const result = samplePassages(episodes(), 6, 4)
+    expect(result.sample.map((p) => p.id).sort()).toEqual(["n-0-0", "n-1-0", "n-2-0", "n-3-0", "n-4-0", "n-5-0"])
+    expect(result.skippedBoilerplate.get("news")).toBe(6)
   })
 })
 
