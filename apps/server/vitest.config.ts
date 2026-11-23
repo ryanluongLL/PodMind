@@ -16,6 +16,7 @@ export default defineConfig({
         "src/transcripts/feedTranscript.ts",
         "src/transcripts/downloadTranscript.ts",
         "src/services/transcriber.ts",
+        "src/bench/corpus.ts",
       ],
       exclude: ["**/*.test.ts"],
       thresholds: {

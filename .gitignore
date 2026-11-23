@@ -16,3 +16,6 @@ blob-report/
 
 # Lighthouse CI reports
 .lighthouseci/
+
+# Search benchmark data: publisher transcripts, never committed
+apps/server/bench-data/
