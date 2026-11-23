@@ -14,7 +14,9 @@
     "test:integration": "vitest run --config vitest.integration.config.ts",
     "e2e:server": "tsx src/e2e/server.ts",
     "perf:api": "tsx src/perf/loadTest.ts",
-    "bench:corpus": "tsx src/bench/buildCorpus.ts"
+    "bench:corpus": "tsx src/bench/buildCorpus.ts",
+    "bench:sample": "tsx src/bench/sampleQueries.ts",
+    "bench:check": "tsx src/bench/checkQueries.ts"
   },
   "keywords": [],
   "author": "",
