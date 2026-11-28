@@ -1,0 +1,67 @@
+{
+  "ranAt": "2026-11-28T07:30:30.273Z",
+  "machine": {
+    "cpu": "Apple M1",
+    "cores": 8,
+    "node": "v26.8.1",
+    "platform": "darwin arm64"
+  },
+  "cutoff": 10,
+  "timedRuns": 5,
+  "reports": [
+    {
+      "engine": "bm25",
+      "buildMs": 766,
+      "overall": {
+        "queries": 60,
+        "recallAt10": 0.167,
+        "mrrAt10": 0.065,
+        "p50Ms": 0.097,
+        "p95Ms": 0.351
+      },
+      "byFeed": {
+        "buzzcast": {
+          "queries": 30,
+          "recallAt10": 0.1,
+          "mrrAt10": 0.013,
+          "p50Ms": 0.117,
+          "p95Ms": 0.393
+        },
+        "podnews": {
+          "queries": 30,
+          "recallAt10": 0.233,
+          "mrrAt10": 0.117,
+          "p50Ms": 0.085,
+          "p95Ms": 0.216
+        }
+      }
+    },
+    {
+      "engine": "bm25-no-stem",
+      "buildMs": 378.9,
+      "overall": {
+        "queries": 60,
+        "recallAt10": 0.167,
+        "mrrAt10": 0.077,
+        "p50Ms": 0.044,
+        "p95Ms": 0.124
+      },
+      "byFeed": {
+        "buzzcast": {
+          "queries": 30,
+          "recallAt10": 0.067,
+          "mrrAt10": 0.022,
+          "p50Ms": 0.042,
+          "p95Ms": 0.153
+        },
+        "podnews": {
+          "queries": 30,
+          "recallAt10": 0.267,
+          "mrrAt10": 0.132,
+          "p50Ms": 0.045,
+          "p95Ms": 0.116
+        }
+      }
+    }
+  ]
+}

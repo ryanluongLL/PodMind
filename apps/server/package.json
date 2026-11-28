@@ -16,7 +16,8 @@
     "perf:api": "tsx src/perf/loadTest.ts",
     "bench:corpus": "tsx src/bench/buildCorpus.ts",
     "bench:sample": "tsx src/bench/sampleQueries.ts",
-    "bench:check": "tsx src/bench/checkQueries.ts"
+    "bench:check": "tsx src/bench/checkQueries.ts",
+    "bench:run": "tsx src/bench/runBenchmark.ts"
   },
   "keywords": [],
   "author": "",

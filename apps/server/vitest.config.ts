@@ -18,8 +18,10 @@ export default defineConfig({
         "src/services/transcriber.ts",
         "src/bench/corpus.ts",
         "src/bench/queries.ts",
+        "src/bench/metrics.ts",
+        "src/search/**/*.ts",
       ],
-      exclude: ["**/*.test.ts"],
+      exclude: ["**/*.test.ts", "src/search/types.ts"],
       thresholds: {
         lines: 90,
         functions: 90,
