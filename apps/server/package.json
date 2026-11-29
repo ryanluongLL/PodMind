@@ -17,7 +17,9 @@
     "bench:corpus": "tsx src/bench/buildCorpus.ts",
     "bench:sample": "tsx src/bench/sampleQueries.ts",
     "bench:check": "tsx src/bench/checkQueries.ts",
-    "bench:run": "tsx src/bench/runBenchmark.ts"
+    "bench:run": "tsx src/bench/runBenchmark.ts",
+    "bench:pool": "tsx src/bench/buildPool.ts",
+    "bench:judge": "tsx src/bench/applyJudgments.ts"
   },
   "keywords": [],
   "author": "",

@@ -19,6 +19,7 @@ export default defineConfig({
         "src/bench/corpus.ts",
         "src/bench/queries.ts",
         "src/bench/metrics.ts",
+        "src/bench/pooling.ts",
         "src/search/**/*.ts",
       ],
       exclude: ["**/*.test.ts", "src/search/types.ts"],
