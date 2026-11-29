@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-29T02:34:03.420Z",
+  "ranAt": "2026-11-29T05:05:12.147Z",
   "machine": {
     "embeddingModel": "Xenova/all-MiniLM-L6-v2",
     "cpu": "Apple M1",
@@ -12,145 +12,145 @@
   "reports": [
     {
       "engine": "bm25",
-      "buildMs": 822.2,
+      "buildMs": 881.9,
       "overall": {
         "queries": 60,
-        "recallAt10": 0.167,
-        "mrrAt10": 0.065,
-        "neighborHitAt10": 0.183,
-        "episodeHitAt10": 0.317,
-        "recallAt100": 0.417,
-        "p50Ms": 0.115,
-        "p95Ms": 0.357
+        "recallAt10": 0.32,
+        "mrrAt10": 0.307,
+        "neighborHitAt10": 0.467,
+        "episodeHitAt10": 0.55,
+        "recallAt100": 0.491,
+        "p50Ms": 0.11,
+        "p95Ms": 0.335
       },
       "byFeed": {
         "buzzcast": {
           "queries": 30,
-          "recallAt10": 0.1,
-          "mrrAt10": 0.013,
-          "neighborHitAt10": 0.133,
-          "episodeHitAt10": 0.4,
-          "recallAt100": 0.333,
-          "p50Ms": 0.131,
-          "p95Ms": 0.449
+          "recallAt10": 0.258,
+          "mrrAt10": 0.273,
+          "neighborHitAt10": 0.4,
+          "episodeHitAt10": 0.567,
+          "recallAt100": 0.408,
+          "p50Ms": 0.132,
+          "p95Ms": 0.37
         },
         "podnews": {
           "queries": 30,
-          "recallAt10": 0.233,
-          "mrrAt10": 0.117,
-          "neighborHitAt10": 0.233,
-          "episodeHitAt10": 0.233,
-          "recallAt100": 0.5,
-          "p50Ms": 0.098,
-          "p95Ms": 0.236
+          "recallAt10": 0.381,
+          "mrrAt10": 0.341,
+          "neighborHitAt10": 0.533,
+          "episodeHitAt10": 0.533,
+          "recallAt100": 0.574,
+          "p50Ms": 0.094,
+          "p95Ms": 0.244
         }
       }
     },
     {
       "engine": "bm25-no-stem",
-      "buildMs": 373.8,
+      "buildMs": 465.1,
       "overall": {
         "queries": 60,
-        "recallAt10": 0.167,
-        "mrrAt10": 0.077,
-        "neighborHitAt10": 0.217,
-        "episodeHitAt10": 0.367,
-        "recallAt100": 0.283,
+        "recallAt10": 0.252,
+        "mrrAt10": 0.226,
+        "neighborHitAt10": 0.45,
+        "episodeHitAt10": 0.55,
+        "recallAt100": 0.388,
         "p50Ms": 0.053,
-        "p95Ms": 0.16
+        "p95Ms": 0.172
       },
       "byFeed": {
         "buzzcast": {
           "queries": 30,
-          "recallAt10": 0.067,
-          "mrrAt10": 0.022,
-          "neighborHitAt10": 0.133,
-          "episodeHitAt10": 0.4,
-          "recallAt100": 0.167,
-          "p50Ms": 0.054,
-          "p95Ms": 0.183
+          "recallAt10": 0.169,
+          "mrrAt10": 0.169,
+          "neighborHitAt10": 0.367,
+          "episodeHitAt10": 0.533,
+          "recallAt100": 0.272,
+          "p50Ms": 0.052,
+          "p95Ms": 0.182
         },
         "podnews": {
           "queries": 30,
-          "recallAt10": 0.267,
-          "mrrAt10": 0.132,
-          "neighborHitAt10": 0.3,
-          "episodeHitAt10": 0.333,
-          "recallAt100": 0.4,
-          "p50Ms": 0.052,
-          "p95Ms": 0.137
+          "recallAt10": 0.334,
+          "mrrAt10": 0.284,
+          "neighborHitAt10": 0.533,
+          "episodeHitAt10": 0.567,
+          "recallAt100": 0.503,
+          "p50Ms": 0.053,
+          "p95Ms": 0.146
         }
       }
     },
     {
       "engine": "semantic",
-      "buildMs": 41.5,
+      "buildMs": 46.3,
       "overall": {
         "queries": 60,
-        "recallAt10": 0.167,
-        "mrrAt10": 0.113,
-        "neighborHitAt10": 0.233,
-        "episodeHitAt10": 0.367,
-        "recallAt100": 0.433,
-        "p50Ms": 11.558,
-        "p95Ms": 12.18
+        "recallAt10": 0.284,
+        "mrrAt10": 0.298,
+        "neighborHitAt10": 0.467,
+        "episodeHitAt10": 0.567,
+        "recallAt100": 0.529,
+        "p50Ms": 11.626,
+        "p95Ms": 12.328
       },
       "byFeed": {
         "buzzcast": {
           "queries": 30,
-          "recallAt10": 0.133,
-          "mrrAt10": 0.088,
-          "neighborHitAt10": 0.167,
-          "episodeHitAt10": 0.433,
-          "recallAt100": 0.5,
-          "p50Ms": 11.71,
-          "p95Ms": 12.196
+          "recallAt10": 0.297,
+          "mrrAt10": 0.279,
+          "neighborHitAt10": 0.5,
+          "episodeHitAt10": 0.667,
+          "recallAt100": 0.581,
+          "p50Ms": 11.768,
+          "p95Ms": 13.154
         },
         "podnews": {
           "queries": 30,
-          "recallAt10": 0.2,
-          "mrrAt10": 0.139,
-          "neighborHitAt10": 0.3,
-          "episodeHitAt10": 0.3,
-          "recallAt100": 0.367,
-          "p50Ms": 11.469,
-          "p95Ms": 12.15
+          "recallAt10": 0.27,
+          "mrrAt10": 0.317,
+          "neighborHitAt10": 0.433,
+          "episodeHitAt10": 0.467,
+          "recallAt100": 0.478,
+          "p50Ms": 11.484,
+          "p95Ms": 12.035
         }
       }
     },
     {
       "engine": "hybrid-rrf",
-      "buildMs": 759.5,
+      "buildMs": 766.5,
       "overall": {
         "queries": 60,
-        "recallAt10": 0.233,
-        "mrrAt10": 0.109,
-        "neighborHitAt10": 0.3,
-        "episodeHitAt10": 0.4,
-        "recallAt100": 0.467,
-        "p50Ms": 11.849,
-        "p95Ms": 12.601
+        "recallAt10": 0.425,
+        "mrrAt10": 0.331,
+        "neighborHitAt10": 0.583,
+        "episodeHitAt10": 0.633,
+        "recallAt100": 0.617,
+        "p50Ms": 11.867,
+        "p95Ms": 12.487
       },
       "byFeed": {
         "buzzcast": {
           "queries": 30,
-          "recallAt10": 0.233,
-          "mrrAt10": 0.063,
-          "neighborHitAt10": 0.267,
-          "episodeHitAt10": 0.467,
-          "recallAt100": 0.467,
-          "p50Ms": 11.914,
-          "p95Ms": 12.522
+          "recallAt10": 0.431,
+          "mrrAt10": 0.308,
+          "neighborHitAt10": 0.6,
+          "episodeHitAt10": 0.7,
+          "recallAt100": 0.589,
+          "p50Ms": 11.953,
+          "p95Ms": 12.57
         },
         "podnews": {
           "queries": 30,
-          "recallAt10": 0.233,
-          "mrrAt10": 0.155,
-          "neighborHitAt10": 0.333,
-          "episodeHitAt10": 0.333,
-          "recallAt100": 0.467,
-          "p50Ms": 11.728,
-          "p95Ms": 12.811
+          "recallAt10": 0.419,
+          "mrrAt10": 0.354,
+          "neighborHitAt10": 0.567,
+          "episodeHitAt10": 0.567,
+          "recallAt100": 0.644,
+          "p50Ms": 11.74,
+          "p95Ms": 12.357
         }
       }
     }
