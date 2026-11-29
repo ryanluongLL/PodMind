@@ -2,8 +2,12 @@ import os from "node:os"
 import { writeFile } from "node:fs/promises"
 import path from "node:path"
 import { Bm25Engine } from "../search/bm25.js"
+import { HybridEngine } from "../search/hybrid.js"
+import { SemanticEngine, type Embedder } from "../search/semantic.js"
 import type { SearchEngine } from "../search/types.js"
 import { SERVER_ROOT, readCorpus, readQuerySet } from "./benchFiles.js"
+import { loadLocalEmbedder } from "./loadEmbedder.js"
+import { fileVectorCache } from "./vectorCache.js"
 import { CUTOFF, firstRelevantRank, summarize, type QueryResult, type Summary } from "./metrics.js"
 
 /// Runs every labeled query against every engine and reports recall@10,
@@ -21,13 +25,33 @@ const TIMED_RUNS = 5
 
 const RESULTS_FILE = path.join(import.meta.dirname, "results.json")
 
+/// Prints embedding progress on one line that updates in place
+function showProgress(done: number, total: number): void {
+  process.stdout.write(`\r  embedding passages ${done} / ${total}`)
+  if (done === total) {
+    process.stdout.write("\n")
+  }
+}
+
 /// The engines to compare. Stemming off is kept as an ablation: it shows
-/// what the stemmer adds, measured instead of assumed.
-function engines(): SearchEngine[] {
-  return [
+/// what the stemmer adds, measured instead of assumed. Semantic and hybrid
+/// search run only when the local embedding model is installed.
+function engines(embedder: Embedder | null): SearchEngine[] {
+  const list: SearchEngine[] = [
     new Bm25Engine("bm25", {}),
     new Bm25Engine("bm25-no-stem", { tokenize: { stem: false } }),
   ]
+  if (embedder !== null) {
+    const semanticOptions = { cache: fileVectorCache, onProgress: showProgress }
+    list.push(new SemanticEngine("semantic", embedder, semanticOptions))
+    list.push(
+      new HybridEngine("hybrid-rrf", [
+        new Bm25Engine("bm25", {}),
+        new SemanticEngine("semantic", embedder, semanticOptions),
+      ])
+    )
+  }
+  return list
 }
 
 interface EngineReport {
@@ -58,8 +82,16 @@ async function main(): Promise<void> {
   const documents = corpus.map((p) => ({ id: p.id, text: p.text }))
   console.log(`${documents.length} passages, ${queries.length} queries, top ${CUTOFF}\n`)
 
+  const embedder = await loadLocalEmbedder()
+  if (embedder === null) {
+    console.log("Semantic and hybrid search skipped: the embedding model is not installed.")
+    console.log("To add them, run: npm install --prefix tools/embedder\n")
+  } else {
+    console.log(`Embedding model: ${embedder.model} (${embedder.dimensions} dimensions)\n`)
+  }
+
   const reports: EngineReport[] = []
-  for (const engine of engines()) {
+  for (const engine of engines(embedder)) {
     const buildStart = performance.now()
     await engine.build(documents)
     const buildMs = performance.now() - buildStart
@@ -112,6 +144,7 @@ async function main(): Promise<void> {
   }
 
   const machine = {
+    embeddingModel: embedder?.model ?? null,
     cpu: os.cpus()[0]?.model ?? "unknown",
     cores: os.cpus().length,
     node: process.version,
