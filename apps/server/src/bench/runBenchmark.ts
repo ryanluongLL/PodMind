@@ -8,10 +8,17 @@ import type { SearchEngine } from "../search/types.js"
 import { SERVER_ROOT, readCorpus, readQuerySet } from "./benchFiles.js"
 import { loadLocalEmbedder } from "./loadEmbedder.js"
 import { fileVectorCache } from "./vectorCache.js"
-import { CUTOFF, firstRelevantRank, summarize, type QueryResult, type Summary } from "./metrics.js"
+import {
+  CUTOFF,
+  DEEP_CUTOFF,
+  firstRelevantRank,
+  summarize,
+  type QueryResult,
+  type Summary,
+} from "./metrics.js"
 
 /// Runs every labeled query against every engine and reports recall@10,
-/// MRR@10, and search latency.
+/// MRR@10, lenient hit rates, recall@100, and search latency.
 ///
 ///   npm run bench:run --workspace server
 ///
@@ -71,6 +78,9 @@ function tidy(summary: Summary): Summary {
     queries: summary.queries,
     recallAt10: round(summary.recallAt10, 3),
     mrrAt10: round(summary.mrrAt10, 3),
+    neighborHitAt10: round(summary.neighborHitAt10, 3),
+    episodeHitAt10: round(summary.episodeHitAt10, 3),
+    recallAt100: round(summary.recallAt100, 3),
     p50Ms: round(summary.p50Ms, 3),
     p95Ms: round(summary.p95Ms, 3),
   }
@@ -100,13 +110,15 @@ async function main(): Promise<void> {
     for (const q of queries) {
       await engine.search(q.query, CUTOFF)
       const latenciesMs: number[] = []
-      let retrieved: string[] = []
       for (let run = 0; run < TIMED_RUNS; run++) {
         const start = performance.now()
-        const hits = await engine.search(q.query, CUTOFF)
+        await engine.search(q.query, CUTOFF)
         latenciesMs.push(performance.now() - start)
-        retrieved = hits.map((hit) => hit.id)
       }
+      /// One untimed, deeper search for recall@100. Latency is always timed
+      /// at the top 10, which is what a learner's results page asks for.
+      const deep = await engine.search(q.query, DEEP_CUTOFF)
+      const retrieved = deep.map((hit) => hit.id)
       results.push({ queryId: q.id, feed: q.feed, retrieved, relevant: q.relevant, latenciesMs })
     }
 
@@ -132,15 +144,20 @@ async function main(): Promise<void> {
     console.log("")
   }
 
-  console.log("engine          recall@10  MRR@10   p50 ms   p95 ms   build ms")
+  const columns: [string, (r: EngineReport) => string][] = [
+    ["recall@10", (r) => r.overall.recallAt10.toFixed(3)],
+    ["MRR@10", (r) => r.overall.mrrAt10.toFixed(3)],
+    ["neighbor@10", (r) => r.overall.neighborHitAt10.toFixed(3)],
+    ["episode@10", (r) => r.overall.episodeHitAt10.toFixed(3)],
+    ["recall@100", (r) => r.overall.recallAt100.toFixed(3)],
+    ["p50 ms", (r) => r.overall.p50Ms.toFixed(3)],
+    ["p95 ms", (r) => r.overall.p95Ms.toFixed(3)],
+    ["build ms", (r) => r.buildMs.toFixed(0)],
+  ]
+  const header = ["engine".padEnd(15), ...columns.map(([title]) => title.padStart(12))].join("")
+  console.log(header)
   for (const r of reports) {
-    console.log(
-      `${r.engine.padEnd(15)} ${r.overall.recallAt10.toFixed(3).padStart(9)}  ${r.overall.mrrAt10
-        .toFixed(3)
-        .padStart(6)}  ${r.overall.p50Ms.toFixed(3).padStart(7)}  ${r.overall.p95Ms
-        .toFixed(3)
-        .padStart(7)}  ${r.buildMs.toFixed(0).padStart(9)}`
-    )
+    console.log([r.engine.padEnd(15), ...columns.map(([, value]) => value(r).padStart(12))].join(""))
   }
 
   const machine = {

@@ -63,6 +63,60 @@ export function percentile(values: number[], p: number): number {
   return sorted[index] as number
 }
 
+/// Passage ids look like "<episodeId>-<four digit index>", for example
+/// "buzzcast-3f2a91c0b7d4-0012". Returns null for an id in any other shape.
+export function parsePassageId(id: string): { episodeId: string; index: number } | null {
+  const dash = id.lastIndexOf("-")
+  if (dash <= 0) {
+    return null
+  }
+  const index = Number(id.slice(dash + 1))
+  if (!Number.isInteger(index) || index < 0) {
+    return null
+  }
+  return { episodeId: id.slice(0, dash), index }
+}
+
+/// Decides whether a retrieved passage counts as finding a labeled one
+export type Match = (retrievedId: string, relevantId: string) => boolean
+
+export const exactMatch: Match = (retrievedId, relevantId) => retrievedId === relevantId
+
+/// Passages are cut every 80 or so words, so an answer can start at the end
+/// of one passage and run into the next. A learner sent to the passage just
+/// before or after still hears the answer, so this counts as found.
+export const neighborMatch: Match = (retrievedId, relevantId) => {
+  const a = parsePassageId(retrievedId)
+  const b = parsePassageId(relevantId)
+  if (a === null || b === null) {
+    return retrievedId === relevantId
+  }
+  return a.episodeId === b.episodeId && Math.abs(a.index - b.index) <= 1
+}
+
+/// The loosest reading: the right episode, anywhere in it
+export const sameEpisodeMatch: Match = (retrievedId, relevantId) => {
+  const a = parsePassageId(retrievedId)
+  const b = parsePassageId(relevantId)
+  if (a === null || b === null) {
+    return retrievedId === relevantId
+  }
+  return a.episodeId === b.episodeId
+}
+
+/// 1 when any of the top k matches any relevant passage, else 0
+export function hitAtK(retrieved: string[], relevant: string[], k: number, match: Match): number {
+  const top = retrieved.slice(0, k)
+  for (const retrievedId of top) {
+    for (const relevantId of relevant) {
+      if (match(retrievedId, relevantId)) {
+        return 1
+      }
+    }
+  }
+  return 0
+}
+
 export interface QueryResult {
   queryId: string
   feed: string
@@ -75,18 +129,30 @@ export interface Summary {
   queries: number
   recallAt10: number
   mrrAt10: number
+  /// The passage before or after the labeled one also counts
+  neighborHitAt10: number
+  /// Any passage from the labeled episode counts
+  episodeHitAt10: number
+  /// How often the labeled passage is anywhere in the top 100: close or nowhere near
+  recallAt100: number
   p50Ms: number
   p95Ms: number
 }
 
 export const CUTOFF = 10
+export const DEEP_CUTOFF = 100
 
+/// "retrieved" holds the top DEEP_CUTOFF results, so the top 10 metrics and
+/// recall@100 come from the same ranking
 export function summarize(results: QueryResult[]): Summary {
   const latencies = results.flatMap((r) => r.latenciesMs)
   return {
     queries: results.length,
     recallAt10: mean(results.map((r) => recallAtK(r.retrieved, r.relevant, CUTOFF))),
     mrrAt10: mean(results.map((r) => reciprocalRank(r.retrieved, r.relevant, CUTOFF))),
+    neighborHitAt10: mean(results.map((r) => hitAtK(r.retrieved, r.relevant, CUTOFF, neighborMatch))),
+    episodeHitAt10: mean(results.map((r) => hitAtK(r.retrieved, r.relevant, CUTOFF, sameEpisodeMatch))),
+    recallAt100: mean(results.map((r) => recallAtK(r.retrieved, r.relevant, DEEP_CUTOFF))),
     p50Ms: percentile(latencies, 50),
     p95Ms: percentile(latencies, 95),
   }
