@@ -1,0 +1,9 @@
+{
+  "name": "podmind-embedder",
+  "private": true,
+  "description": "Local embedding model for the PodMind search benchmark. Kept out of the npm workspaces so CI and Render never install it.",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  }
+}

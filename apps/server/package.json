@@ -13,7 +13,13 @@
     "test:coverage": "vitest run --coverage",
     "test:integration": "vitest run --config vitest.integration.config.ts",
     "e2e:server": "tsx src/e2e/server.ts",
-    "perf:api": "tsx src/perf/loadTest.ts"
+    "perf:api": "tsx src/perf/loadTest.ts",
+    "bench:corpus": "tsx src/bench/buildCorpus.ts",
+    "bench:sample": "tsx src/bench/sampleQueries.ts",
+    "bench:check": "tsx src/bench/checkQueries.ts",
+    "bench:run": "tsx src/bench/runBenchmark.ts",
+    "bench:pool": "tsx src/bench/buildPool.ts",
+    "bench:judge": "tsx src/bench/applyJudgments.ts"
   },
   "keywords": [],
   "author": "",

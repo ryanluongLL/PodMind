@@ -1,0 +1,615 @@
+{
+  "seed": 20261121,
+  "perFeed": 30,
+  "queries": [
+    {
+      "id": "q001",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-6b1312c50fbc-0062",
+      "query": "what do the hosts love most about their job",
+      "relevant": [
+        "buzzcast-6b1312c50fbc-0062"
+      ]
+    },
+    {
+      "id": "q002",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-5ad0a792e7f0-0072",
+      "query": "complaint that social apps try to do everything",
+      "relevant": [
+        "buzzcast-5ad0a792e7f0-0072"
+      ]
+    },
+    {
+      "id": "q003",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-0935e3d6f325-0112",
+      "query": "how to tell if a co-host applicant used ChatGPT",
+      "relevant": [
+        "buzzcast-0935e3d6f325-0112"
+      ]
+    },
+    {
+      "id": "q004",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-346009e8579c-0010",
+      "query": "when should an interviewer cut in on a guest's story",
+      "relevant": [
+        "buzzcast-346009e8579c-0010"
+      ]
+    },
+    {
+      "id": "q005",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-bcb6424a5774-0013",
+      "query": "hiding and finding containers outdoors",
+      "relevant": [
+        "buzzcast-bcb6424a5774-0013",
+        "buzzcast-cfc22f8cae0d-0113"
+      ]
+    },
+    {
+      "id": "q006",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-c11af533e56f-0042",
+      "query": "show where a married couple talks about working on airplanes",
+      "relevant": [
+        "buzzcast-c11af533e56f-0042",
+        "buzzcast-67b6e30b6e4e-0017"
+      ]
+    },
+    {
+      "id": "q007",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-60018ff3101b-0112",
+      "query": "which podcast got featured for video on apple's front page",
+      "relevant": [
+        "buzzcast-60018ff3101b-0112",
+        "buzzcast-0935e3d6f325-0140"
+      ]
+    },
+    {
+      "id": "q008",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-21b863e53b18-0012",
+      "query": "why new creators might not want their numbers public",
+      "relevant": [
+        "buzzcast-21b863e53b18-0012",
+        "buzzcast-8b4eb8adf358-0077"
+      ]
+    },
+    {
+      "id": "q009",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-b57863921245-0031",
+      "query": "getting picked by apple editors by matching what's in the news",
+      "relevant": [
+        "buzzcast-b57863921245-0031",
+        "buzzcast-ca7e2034d1db-0102",
+        "buzzcast-c6bba071db43-0091"
+      ]
+    },
+    {
+      "id": "q010",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-c9d5f6dcf8e1-0061",
+      "query": "will video sites help most shows or only a handful",
+      "relevant": [
+        "buzzcast-c9d5f6dcf8e1-0061",
+        "buzzcast-26f4e7aff13f-0104"
+      ]
+    },
+    {
+      "id": "q011",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-555a70de2925-0003",
+      "query": "who is winning the listening race between the two big podcast apps",
+      "relevant": [
+        "buzzcast-555a70de2925-0003"
+      ]
+    },
+    {
+      "id": "q012",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-d473dd18f3a1-0001",
+      "query": "mystery of strange download numbers from one small town",
+      "relevant": [
+        "buzzcast-d473dd18f3a1-0001",
+        "buzzcast-d473dd18f3a1-0002",
+        "buzzcast-761d0156f16f-0001"
+      ]
+    },
+    {
+      "id": "q013",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-760b4f449e30-0055",
+      "query": "bringing back a quick pick-one game segment",
+      "relevant": [
+        "buzzcast-760b4f449e30-0055"
+      ]
+    },
+    {
+      "id": "q014",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-655bc1584f55-0001",
+      "query": "when will podcast advertising reach a billion dollars",
+      "relevant": [
+        "buzzcast-655bc1584f55-0001"
+      ]
+    },
+    {
+      "id": "q015",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-06cd53e2fbe4-0056",
+      "query": "how to decide which lines to remove when editing an interview",
+      "relevant": [
+        "buzzcast-06cd53e2fbe4-0056"
+      ]
+    },
+    {
+      "id": "q016",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-4ad8863a1b9d-0068",
+      "query": "why should a podcaster build an email list",
+      "relevant": [
+        "buzzcast-4ad8863a1b9d-0068",
+        "buzzcast-4ad8863a1b9d-0079",
+        "buzzcast-a1b143c93e43-0009",
+        "buzzcast-4ad8863a1b9d-0070"
+      ]
+    },
+    {
+      "id": "q017",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-3e5c774b9b05-0047",
+      "query": "viral joke about needing someone to do office work on a flight",
+      "relevant": [
+        "buzzcast-3e5c774b9b05-0047"
+      ]
+    },
+    {
+      "id": "q018",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-3764e7079d94-0106",
+      "query": "do links count toward the episode notes length limit",
+      "relevant": [
+        "buzzcast-3764e7079d94-0106",
+        "buzzcast-78b686520d2a-0024"
+      ]
+    },
+    {
+      "id": "q019",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-1bcc9e3039b1-0045",
+      "query": "do hosts care about a guest's resume",
+      "relevant": [
+        "buzzcast-1bcc9e3039b1-0045",
+        "buzzcast-1bcc9e3039b1-0039",
+        "buzzcast-1bcc9e3039b1-0042"
+      ]
+    },
+    {
+      "id": "q020",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-5ffd67e6e590-0030",
+      "query": "censoring a clip made it sound like swearing",
+      "relevant": [
+        "buzzcast-5ffd67e6e590-0030"
+      ]
+    },
+    {
+      "id": "q021",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-fa6a956c2699-0065",
+      "query": "app feature that trims silence between words",
+      "relevant": [
+        "buzzcast-fa6a956c2699-0065",
+        "buzzcast-26f4e7aff13f-0083",
+        "buzzcast-e12e50357500-0070",
+        "buzzcast-3acd660bb668-0172",
+        "buzzcast-b7794e913dda-0031",
+        "buzzcast-9e51ff8b8756-0037"
+      ]
+    },
+    {
+      "id": "q022",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-37db07410ee0-0019",
+      "query": "best way to watch a late night comedy show without ads",
+      "relevant": [
+        "buzzcast-37db07410ee0-0019"
+      ]
+    },
+    {
+      "id": "q023",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-23d50c2cde4c-0019",
+      "query": "stop waiting for things to be perfect before you start",
+      "relevant": [
+        "buzzcast-23d50c2cde4c-0019",
+        "buzzcast-896fef42ee3c-0013",
+        "buzzcast-896fef42ee3c-0017",
+        "buzzcast-92856ed3a227-0048",
+        "buzzcast-1cd7a2427686-0003",
+        "buzzcast-92856ed3a227-0040"
+      ]
+    },
+    {
+      "id": "q024",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-f0d9e21f3584-0112",
+      "query": "can you trust where your audience is from in your stats",
+      "relevant": [
+        "buzzcast-f0d9e21f3584-0112"
+      ]
+    },
+    {
+      "id": "q025",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-1bfa31d39d26-0024",
+      "query": "secret hidden in the new dark mode nobody has found",
+      "relevant": [
+        "buzzcast-1bfa31d39d26-0024",
+        "buzzcast-1bfa31d39d26-0026",
+        "buzzcast-1bfa31d39d26-0027"
+      ]
+    },
+    {
+      "id": "q026",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-99e3ad96213c-0068",
+      "query": "using hand signs with your co-host while recording",
+      "relevant": [
+        "buzzcast-99e3ad96213c-0068",
+        "buzzcast-1750b7d6f8ea-0091",
+        "buzzcast-1db62fc91e02-0024"
+      ]
+    },
+    {
+      "id": "q027",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-4b89e4ebab84-0057",
+      "query": "gadget for capturing ideas without your phone",
+      "relevant": [
+        "buzzcast-4b89e4ebab84-0057"
+      ]
+    },
+    {
+      "id": "q028",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-51a887b8b1b0-0026",
+      "query": "letting a show suggest other shows to its fans",
+      "relevant": [
+        "buzzcast-51a887b8b1b0-0026"
+      ]
+    },
+    {
+      "id": "q029",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-4f3f9042d409-0027",
+      "query": "networks selling one paid bundle of many shows",
+      "relevant": [
+        "buzzcast-4f3f9042d409-0027"
+      ]
+    },
+    {
+      "id": "q030",
+      "feed": "buzzcast",
+      "sourcePassageId": "buzzcast-600fc5852da3-0007",
+      "query": "what happened when hackers took a podcast site down",
+      "relevant": [
+        "buzzcast-600fc5852da3-0007",
+        "buzzcast-600fc5852da3-0000",
+        "buzzcast-600fc5852da3-0009",
+        "buzzcast-600fc5852da3-0044"
+      ]
+    },
+    {
+      "id": "q031",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-77fd91af01e3-0000",
+      "query": "which group of shows did acast take over",
+      "relevant": [
+        "podnews-77fd91af01e3-0000"
+      ]
+    },
+    {
+      "id": "q032",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-148f36104931-0005",
+      "query": "company flooding apps with thousands of AI made episodes",
+      "relevant": [
+        "podnews-148f36104931-0005",
+        "podnews-fe5a743a5c86-0002",
+        "buzzcast-eeb746197700-0000",
+        "podnews-e7cec5efaa96-0000"
+      ]
+    },
+    {
+      "id": "q033",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-446a60d11da5-0000",
+      "query": "where is apple's listening growing fastest",
+      "relevant": [
+        "podnews-446a60d11da5-0000"
+      ]
+    },
+    {
+      "id": "q034",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-d4c9425b2afc-0006",
+      "query": "why are my apple download numbers dropping",
+      "relevant": [
+        "podnews-d4c9425b2afc-0006",
+        "buzzcast-c2095983c4d8-0074",
+        "buzzcast-761d0156f16f-0027",
+        "buzzcast-ce866784a4d5-0027",
+        "buzzcast-c2095983c4d8-0075",
+        "buzzcast-ce866784a4d5-0024",
+        "podnews-4aaec08a7640-0001"
+      ]
+    },
+    {
+      "id": "q035",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-7c01aa0ccaea-0007",
+      "query": "podcast to help me fall asleep at night",
+      "relevant": [
+        "podnews-7c01aa0ccaea-0007",
+        "buzzcast-880fc63f917e-0070",
+        "buzzcast-89691f897897-0008",
+        "buzzcast-0b737ad0ff44-0021",
+        "buzzcast-88b63230c984-0057",
+        "buzzcast-f0d9e21f3584-0052"
+      ]
+    },
+    {
+      "id": "q036",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-61254ccfda68-0006",
+      "query": "show debating whether a hot dog counts as a sandwich",
+      "relevant": [
+        "podnews-61254ccfda68-0006"
+      ]
+    },
+    {
+      "id": "q037",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-0318e8ac9cb5-0005",
+      "query": "audio conference on a party island in spain",
+      "relevant": [
+        "podnews-0318e8ac9cb5-0005"
+      ]
+    },
+    {
+      "id": "q038",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-9a5bb11b1a9e-0002",
+      "query": "service to send news announcements about my show to journalists",
+      "relevant": [
+        "podnews-9a5bb11b1a9e-0002"
+      ]
+    },
+    {
+      "id": "q039",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-4e20e6bb8400-0008",
+      "query": "show that uses meals to talk about bigger life topics",
+      "relevant": [
+        "podnews-4e20e6bb8400-0008"
+      ]
+    },
+    {
+      "id": "q040",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-6071001a0e8d-0006",
+      "query": "how many podcasts have stopped publishing",
+      "relevant": [
+        "podnews-6071001a0e8d-0006",
+        "buzzcast-b4ef2e9e60f9-0075",
+        "buzzcast-cb851ef2d9b2-0064",
+        "buzzcast-cb851ef2d9b2-0063",
+        "buzzcast-cb851ef2d9b2-0072"
+      ]
+    },
+    {
+      "id": "q041",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-d64336507553-0001",
+      "query": "recording platform adds email newsletter feature",
+      "relevant": [
+        "podnews-d64336507553-0001"
+      ]
+    },
+    {
+      "id": "q042",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-98df58ac5115-0010",
+      "query": "fiction series about criminals in a canadian city",
+      "relevant": [
+        "podnews-98df58ac5115-0010"
+      ]
+    },
+    {
+      "id": "q043",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-6cf50268fe61-0003",
+      "query": "new show about feeling lonely",
+      "relevant": [
+        "podnews-6cf50268fe61-0003"
+      ]
+    },
+    {
+      "id": "q044",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-4721b9450d8e-0006",
+      "query": "firm that no longer meets industry tracking rules",
+      "relevant": [
+        "podnews-4721b9450d8e-0006"
+      ]
+    },
+    {
+      "id": "q045",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-326888f9c9a6-0002",
+      "query": "pay to hear crime stories before everyone else from a tv news brand",
+      "relevant": [
+        "podnews-326888f9c9a6-0002"
+      ]
+    },
+    {
+      "id": "q046",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-413e143faffc-0002",
+      "query": "big publishers losing audience this year",
+      "relevant": [
+        "podnews-413e143faffc-0002"
+      ]
+    },
+    {
+      "id": "q047",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-ac483dc26f38-0005",
+      "query": "new football club fan podcast in london",
+      "relevant": [
+        "podnews-ac483dc26f38-0005"
+      ]
+    },
+    {
+      "id": "q048",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-1e33b9ace23c-0002",
+      "query": "how much of a show is commercials",
+      "relevant": [
+        "podnews-1e33b9ace23c-0002",
+        "podnews-1e33b9ace23c-0001"
+      ]
+    },
+    {
+      "id": "q049",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-083904b50385-0002",
+      "query": "what share of british people listen to or watch shows",
+      "relevant": [
+        "podnews-083904b50385-0002",
+        "podnews-1f68dbec8d03-0001",
+        "podnews-6cf50268fe61-0001"
+      ]
+    },
+    {
+      "id": "q050",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-f4ebce252764-0001",
+      "query": "who bought the rights to oprah's show",
+      "relevant": [
+        "podnews-f4ebce252764-0001",
+        "podnews-804bf39de4e5-0000"
+      ]
+    },
+    {
+      "id": "q051",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-5a9a59037f56-0005",
+      "query": "independent creators struggling to make money",
+      "relevant": [
+        "podnews-5a9a59037f56-0005",
+        "buzzcast-4abe9970d7d2-0081"
+      ]
+    },
+    {
+      "id": "q052",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-76751a6cfbd1-0001",
+      "query": "cheap fake sports shows made by a robot",
+      "relevant": [
+        "podnews-76751a6cfbd1-0001"
+      ]
+    },
+    {
+      "id": "q053",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-6c0ecb5e3f8b-0002",
+      "query": "apple says nothing changed but producers disagree",
+      "relevant": [
+        "podnews-6c0ecb5e3f8b-0002",
+        "podnews-6c0ecb5e3f8b-0001"
+      ]
+    },
+    {
+      "id": "q054",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-5cde676f3f37-0006",
+      "query": "who was hired to lead production at a new studio",
+      "relevant": [
+        "podnews-5cde676f3f37-0006",
+        "podnews-23da8a4e8418-0010"
+      ]
+    },
+    {
+      "id": "q055",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-c67028bb174d-0006",
+      "query": "fake traffic hitting podcast directories",
+      "relevant": [
+        "podnews-c67028bb174d-0006"
+      ]
+    },
+    {
+      "id": "q056",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-c0c942d1c715-0000",
+      "query": "how much does it cost to post video podcasts to apple through a host",
+      "relevant": [
+        "podnews-c0c942d1c715-0000",
+        "podnews-9b459df59954-0000",
+        "podnews-6485e34b5a37-0001",
+        "buzzcast-bea30b48b063-0032",
+        "podnews-6071001a0e8d-0001",
+        "podnews-0937fb8309e2-0000"
+      ]
+    },
+    {
+      "id": "q057",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-bf618de15671-0009",
+      "query": "malcolm gladwell show about america after the civil war",
+      "relevant": [
+        "podnews-bf618de15671-0009",
+        "podnews-bf618de15671-0008",
+        "podnews-dba5458b64a9-0004"
+      ]
+    },
+    {
+      "id": "q058",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-53c4f354c348-0002",
+      "query": "british production studio shuts down",
+      "relevant": [
+        "podnews-53c4f354c348-0002"
+      ]
+    },
+    {
+      "id": "q059",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-8fc2e20e7dd3-0000",
+      "query": "watching podcasts on the living room tv",
+      "relevant": [
+        "podnews-8fc2e20e7dd3-0000",
+        "buzzcast-74b836a70aa1-0011",
+        "podnews-1a6948ac97a3-0008",
+        "podnews-1a6948ac97a3-0009"
+      ]
+    },
+    {
+      "id": "q060",
+      "feed": "podnews",
+      "sourcePassageId": "podnews-1277d44c618f-0004",
+      "query": "new stats tool for creators",
+      "relevant": [
+        "podnews-1277d44c618f-0004",
+        "buzzcast-b68feb9e70a7-0009",
+        "buzzcast-a7611a04b7f4-0017"
+      ]
+    }
+  ]
+}

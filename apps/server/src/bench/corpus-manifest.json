@@ -1,0 +1,4009 @@
+{
+  "builtAt": "2026-11-19T21:45:52.055Z",
+  "passageTargetWords": 80,
+  "passageMaxSeconds": 60,
+  "feeds": [
+    {
+      "key": "podnews",
+      "url": "https://podnews.net/rss",
+      "title": "Podnews Daily - podcast industry and podcasting news"
+    },
+    {
+      "key": "buzzcast",
+      "url": "https://feeds.buzzsprout.com/231452.rss",
+      "title": "Buzzcast"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "podnews-76751a6cfbd1",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/ai-sports-slopcaster",
+      "title": "An AI slopcaster returns: targeting sports shows",
+      "publishedAt": "2026-11-19T11:00:00.000Z",
+      "passages": 8,
+      "words": 731,
+      "textHash": "19453011fe080ea29f995b013b823b655cc7a4da"
+    },
+    {
+      "id": "podnews-6eef8bd0e188",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/eof-9million",
+      "title": "“JLD” sells Entrepreneurs On Fire for up to $9 million",
+      "publishedAt": "2026-11-18T10:14:26.000Z",
+      "passages": 6,
+      "words": 501,
+      "textHash": "56e4252f3ea0a8923427673516c0ec3eaf3b481e"
+    },
+    {
+      "id": "podnews-1a6948ac97a3",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/overcast-skip-to-launch",
+      "title": "Cloudy outlook? Overcast to launch ad-skipping",
+      "publishedAt": "2026-11-17T10:00:45.000Z",
+      "passages": 12,
+      "words": 1043,
+      "textHash": "f99149a5b596fc7221b9d2d9abc7c2992fc6ce27"
+    },
+    {
+      "id": "podnews-89dbb455f42e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-tv-apple-podcasts",
+      "title": "Breaking: Apple TV to get video podcasts",
+      "publishedAt": "2026-11-16T12:53:05.000Z",
+      "passages": 14,
+      "words": 1223,
+      "textHash": "c2d0d4d6b290f971a28510f0865a0db01b7595ea"
+    },
+    {
+      "id": "podnews-79692235f5df",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bartlett-beaten",
+      "title": "Bartlett’s crown snatched",
+      "publishedAt": "2026-11-13T10:15:41.000Z",
+      "passages": 6,
+      "words": 486,
+      "textHash": "732724b54a17a6cc8baeaecd108969977eb99149"
+    },
+    {
+      "id": "podnews-1277d44c618f",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/iheart-sale-not",
+      "title": "iHeart podcast division (not) for sale?",
+      "publishedAt": "2026-11-12T11:53:26.000Z",
+      "passages": 8,
+      "words": 727,
+      "textHash": "9a08fd5855ce57c1bd40b0425fc02853c30861ad"
+    },
+    {
+      "id": "podnews-b5f86962e2b2",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/fake-shows-muse-podcasting",
+      "title": "More fake shows on the way, as Meta’s Muse gets into podcasting",
+      "publishedAt": "2026-11-11T10:03:47.000Z",
+      "passages": 8,
+      "words": 724,
+      "textHash": "43c271b91010b09bf6020f21ab34208a30037cc7"
+    },
+    {
+      "id": "podnews-8612955942f2",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/copycat-podcasts",
+      "title": "Action on copycat podcasts",
+      "publishedAt": "2026-11-10T11:18:43.000Z",
+      "passages": 8,
+      "words": 679,
+      "textHash": "155fd60f10b99c5295c198128301ac2ebd7b0f17"
+    },
+    {
+      "id": "podnews-c67028bb174d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/radio-vs-podcasts-time",
+      "title": "For 18-34s, time with podcasts nears time with radio",
+      "publishedAt": "2026-11-09T11:33:07.000Z",
+      "passages": 10,
+      "words": 909,
+      "textHash": "d639ca304b1dfc6375d248514959f9927a123225"
+    },
+    {
+      "id": "podnews-577294959416",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/independent-awards-2026",
+      "title": "Independent Podcast Awards: the winners from London",
+      "publishedAt": "2026-11-06T07:12:55.000Z",
+      "passages": 9,
+      "words": 803,
+      "textHash": "a54ea849e8212e97380b29702cc5860748139320"
+    },
+    {
+      "id": "podnews-446a60d11da5",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-podcasts-japan",
+      "title": "Apple Podcasts: big in Japan",
+      "publishedAt": "2026-11-05T12:49:47.000Z",
+      "passages": 8,
+      "words": 648,
+      "textHash": "981ad6797d304316e9e98363f09c7c8b468fe8fd"
+    },
+    {
+      "id": "podnews-11b334e1a799",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podshow-london-27-tix",
+      "title": "The Podcast Show London 2027 tickets go on sale: new stages announced",
+      "publishedAt": "2026-11-04T10:04:53.000Z",
+      "passages": 9,
+      "words": 761,
+      "textHash": "26f1df0d95258e95b738d8cf40678bcf3783f13c"
+    },
+    {
+      "id": "podnews-6b779116bce6",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/france-audio-research",
+      "title": "Now, “liquid content” is a thing in France, too",
+      "publishedAt": "2026-11-03T10:57:40.000Z",
+      "passages": 7,
+      "words": 614,
+      "textHash": "1fdd2a32381da32fe496be3d112c71c9ba55b8b6"
+    },
+    {
+      "id": "podnews-7c01aa0ccaea",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bartlett-vs-rogan",
+      "title": "Bartlett beats Rogan for most subscribed video podcast",
+      "publishedAt": "2026-11-02T10:04:36.000Z",
+      "passages": 9,
+      "words": 816,
+      "textHash": "37254b3dfc6e634c03f4b434ccc9553ee731b184"
+    },
+    {
+      "id": "podnews-a4254cc4eb72",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-one-multiple",
+      "title": "Who’s buying PodcastOne?",
+      "publishedAt": "2026-10-30T09:15:44.000Z",
+      "passages": 7,
+      "words": 584,
+      "textHash": "e06225211f4407eaf288868d76bfa60b4501604b"
+    },
+    {
+      "id": "podnews-083904b50385",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/tripus-live-stream-us",
+      "title": "Rest Is Politics US to livestream election results",
+      "publishedAt": "2026-10-29T12:21:09.000Z",
+      "passages": 5,
+      "words": 451,
+      "textHash": "0ed7f603e99a56a4f10609baffffa1cb660d82e4"
+    },
+    {
+      "id": "podnews-100e49206738",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/dial-flipper-app",
+      "title": "New podcast app built for discoverability first",
+      "publishedAt": "2026-10-28T10:53:19.000Z",
+      "passages": 10,
+      "words": 906,
+      "textHash": "c02d0243719397171cf15647a51f2043e6801765"
+    },
+    {
+      "id": "podnews-005b69355e7e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-host-copy-shows",
+      "title": "The podcast hoster helping people to copy your show",
+      "publishedAt": "2026-10-27T11:00:44.000Z",
+      "passages": 7,
+      "words": 662,
+      "textHash": "09440daaaabb72db016356a7639c44e40263bec4"
+    },
+    {
+      "id": "podnews-7890f72f108f",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/clone-ai-voice-hack",
+      "title": "The cloned podcast that carried on publishing",
+      "publishedAt": "2026-10-26T11:12:31.000Z",
+      "passages": 11,
+      "words": 926,
+      "textHash": "492bb6f5d25506d770d0031770a145bed82d974f"
+    },
+    {
+      "id": "podnews-6adc3d277969",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-radio-rental-bricks",
+      "title": "The horror podcast visualized in LEGO",
+      "publishedAt": "2026-10-23T10:26:12.000Z",
+      "passages": 7,
+      "words": 563,
+      "textHash": "d13619f5d2a1be4e1947376867954d9e91dbe213"
+    },
+    {
+      "id": "podnews-5bc4d8505541",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/onairfest-100",
+      "title": "On Air Fest celebrates ten years of big moments",
+      "publishedAt": "2026-10-22T12:31:49.000Z",
+      "passages": 10,
+      "words": 840,
+      "textHash": "8f9f7ff9c76beee9bc9826351c7d1f407f6bd2d2"
+    },
+    {
+      "id": "podnews-0eee9148139a",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-memberships",
+      "title": "Spotify enhances its Spotify Memberships",
+      "publishedAt": "2026-10-21T07:33:30.000Z",
+      "passages": 9,
+      "words": 745,
+      "textHash": "a93090f64c7e820814a107405017cfef65e51ff9"
+    },
+    {
+      "id": "podnews-9d902c846fb4",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/wtf-video",
+      "title": "WTF returns in visual form",
+      "publishedAt": "2026-10-20T09:54:25.000Z",
+      "passages": 10,
+      "words": 880,
+      "textHash": "9366980a0db0f4affcd4c57095393b9b7509b897"
+    },
+    {
+      "id": "podnews-d4c9425b2afc",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/politics-podcast-appearances",
+      "title": "Podcast appearances influence voters - say voters",
+      "publishedAt": "2026-10-19T08:22:32.000Z",
+      "passages": 11,
+      "words": 943,
+      "textHash": "be88efe2a7e68956238da6db220dc9caa1c6ba81"
+    },
+    {
+      "id": "podnews-689adc43f060",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/pave-disney-hulu-clues",
+      "title": "PAVE Studios shows head to Disney+ and Hulu",
+      "publishedAt": "2026-10-16T10:09:41.000Z",
+      "passages": 8,
+      "words": 724,
+      "textHash": "c99d1546c35670e4e3d54eb78063cbc66568ab3e"
+    },
+    {
+      "id": "podnews-6e498a70033c",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/creator-trust",
+      "title": "Podcast hosts are your friends: but better",
+      "publishedAt": "2026-10-15T10:00:00.000Z",
+      "passages": 7,
+      "words": 546,
+      "textHash": "29b24c642c75c44628866e910683faf98f158b8e"
+    },
+    {
+      "id": "podnews-1efe1d495fae",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/liquid-studios-podnews",
+      "title": "Liquid Studios reveals strategy; visualises Podnews",
+      "publishedAt": "2026-10-14T09:44:12.000Z",
+      "passages": 9,
+      "words": 738,
+      "textHash": "440eb32e501cd97f32fb8134a245e172ebf47664"
+    },
+    {
+      "id": "podnews-efd6ff0377a3",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-app-fiction",
+      "title": "A podcast app just for audio fiction",
+      "publishedAt": "2026-10-13T05:16:29.000Z",
+      "passages": 8,
+      "words": 691,
+      "textHash": "6742c35777446edca52e17f2b2ee0bd608a77bd9"
+    },
+    {
+      "id": "podnews-73645388a571",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/castro-maple-media",
+      "title": "Maple Media buys the indie Castro app",
+      "publishedAt": "2026-10-12T11:43:42.000Z",
+      "passages": 13,
+      "words": 1182,
+      "textHash": "505133cb7bb69c4ccec19cdd5df2f7cd81e92b16"
+    },
+    {
+      "id": "podnews-987e9873245e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/yellow-warning",
+      "title": "A warning about podcast ad load?",
+      "publishedAt": "2026-10-09T12:10:37.000Z",
+      "passages": 8,
+      "words": 679,
+      "textHash": "4ce46a2058962f133f845e829868eae6665ae0a6"
+    },
+    {
+      "id": "podnews-8d7855efd1d1",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/ad-revenue-global-2026",
+      "title": "Online audio ad revenue to soar to $16.6bn this year",
+      "publishedAt": "2026-10-08T11:00:31.000Z",
+      "passages": 8,
+      "words": 669,
+      "textHash": "83462085215ca41066582427564bcbd393ca954d"
+    },
+    {
+      "id": "podnews-a282928cb890",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-podcasts-creators-aus-26",
+      "title": "Apple Podcasts highlights “Creators We Love” for Australia",
+      "publishedAt": "2026-10-07T10:40:00.000Z",
+      "passages": 7,
+      "words": 631,
+      "textHash": "385ce49826f059fb7282252dea1bc70270c43c54"
+    },
+    {
+      "id": "podnews-dbdfe19d100d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/barometer-brand-suitability",
+      "title": "Brand suitability for Amazon Ads DVA+",
+      "publishedAt": "2026-10-06T11:22:46.000Z",
+      "passages": 6,
+      "words": 492,
+      "textHash": "d24c78ceea5269671791660230e9d7bf9cd4eced"
+    },
+    {
+      "id": "podnews-7d0e5bdbf3a8",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/fable-and-folly-closes",
+      "title": "Podcast network Fable and Folly is to close",
+      "publishedAt": "2026-10-05T06:25:51.000Z",
+      "passages": 9,
+      "words": 746,
+      "textHash": "e1fc0ba3c0fd98d97e416d348fdf8202f608e741"
+    },
+    {
+      "id": "podnews-6c0ecb5e3f8b",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-podcasts-algorithmic-view",
+      "title": "Apple Podcasts algorithm drops country-specific curation",
+      "publishedAt": "2026-10-02T11:32:19.000Z",
+      "passages": 8,
+      "words": 681,
+      "textHash": "7dbca5e47d306b35ee1769e6b78d7d426034bcdb"
+    },
+    {
+      "id": "podnews-2b0da792e98e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-landscape-26",
+      "title": "Reach of podcasts stays steady: The Podcast Landscape 2026",
+      "publishedAt": "2026-10-01T10:12:15.000Z",
+      "passages": 6,
+      "words": 518,
+      "textHash": "c97055c9e171d1ee6ee64a7f01caf66e17d11832"
+    },
+    {
+      "id": "podnews-9569f2ad16c2",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/pmnyc-online-sessions",
+      "title": "Podcast Movement NYC puts all sessions online",
+      "publishedAt": "2026-09-30T10:24:22.000Z",
+      "passages": 9,
+      "words": 832,
+      "textHash": "5512507df8272802ae71c050acfe831d9ef5c772"
+    },
+    {
+      "id": "podnews-e7cec5efaa96",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/inception-point-pr-stunt",
+      "title": "Was Inception Point AI just a PR stunt?",
+      "publishedAt": "2026-09-29T10:30:00.000Z",
+      "passages": 7,
+      "words": 642,
+      "textHash": "62579c18ec45ad4b5b0d12de86bb5db9d2cae957"
+    },
+    {
+      "id": "podnews-c412aa48a06b",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/patreon-per-creation",
+      "title": "Patreon removes “per-creation” memberships: goes monthly only",
+      "publishedAt": "2026-09-28T08:52:57.000Z",
+      "passages": 7,
+      "words": 644,
+      "textHash": "1eb604c9817c58708bdf3ab84d0374102a500299"
+    },
+    {
+      "id": "podnews-61254ccfda68",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/youtube-new-features",
+      "title": "YouTube reveals new features",
+      "publishedAt": "2026-09-25T12:07:35.000Z",
+      "passages": 8,
+      "words": 670,
+      "textHash": "0602a994438454ce7c8b0b3ac40c824414740356"
+    },
+    {
+      "id": "podnews-92b5c6aa146b",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/helping-the-gatekeepers",
+      "title": "Why help the big gatekeepers?",
+      "publishedAt": "2026-09-24T11:12:16.000Z",
+      "passages": 7,
+      "words": 636,
+      "textHash": "7cc4228707172a48901144d103530ba3f614ad7d"
+    },
+    {
+      "id": "podnews-0318e8ac9cb5",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/acast-podcast-pulse-formats",
+      "title": "Acast: “the format argument is over”",
+      "publishedAt": "2026-09-23T10:49:55.000Z",
+      "passages": 9,
+      "words": 768,
+      "textHash": "ac480d4f742daaa66308d0b46e9eaad151d168b9"
+    },
+    {
+      "id": "podnews-fb832f704a05",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-google-bad",
+      "title": "Apple & Google making money from ad-blocking podcast apps",
+      "publishedAt": "2026-09-22T10:48:15.000Z",
+      "passages": 12,
+      "words": 1042,
+      "textHash": "4e82bc9241b62d724e6ee1d57d81c28a7f82c77b"
+    },
+    {
+      "id": "podnews-4721b9450d8e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/engaged-views-only",
+      "title": "Agencies agree to only buy on “engaged views”",
+      "publishedAt": "2026-09-21T10:10:30.000Z",
+      "passages": 13,
+      "words": 1090,
+      "textHash": "29f89ce0be9afff4c73147b37107963b42df764d"
+    },
+    {
+      "id": "podnews-ad4bcae7e23d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcasts-front-of-store",
+      "title": "Are podcasts at the front of the store?",
+      "publishedAt": "2026-09-18T10:52:28.000Z",
+      "passages": 9,
+      "words": 745,
+      "textHash": "9a830f8e03e4c3832b76e6996f60d255542d340c"
+    },
+    {
+      "id": "podnews-4e20e6bb8400",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/iab-framework",
+      "title": "IAB: a new framework is “not needed” for measurement",
+      "publishedAt": "2026-09-17T03:42:55.000Z",
+      "passages": 10,
+      "words": 831,
+      "textHash": "fefe103a9665ba741e7bd21292eb5441e11589fe"
+    },
+    {
+      "id": "podnews-9c2b10f62f5d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/machine-gods-newton-roose",
+      "title": "A new home for Kevin Roose and Casey Newton",
+      "publishedAt": "2026-09-16T10:36:47.000Z",
+      "passages": 10,
+      "words": 827,
+      "textHash": "9475c90025a392464400c9a4c2c962b9f430d4f0"
+    },
+    {
+      "id": "podnews-42a15f581256",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/ira-glass-deeper",
+      "title": "Ira Glass: Podcasts go deeper, and so do the ads",
+      "publishedAt": "2026-09-15T11:02:55.000Z",
+      "passages": 8,
+      "words": 703,
+      "textHash": "1efa82e83ef294679f5c1e5a7ce605af9cdf183a"
+    },
+    {
+      "id": "podnews-145c05cdf7f8",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-week-nyc-2026",
+      "title": "Podcast Week kicks off in NYC",
+      "publishedAt": "2026-09-14T01:57:43.000Z",
+      "passages": 10,
+      "words": 866,
+      "textHash": "8daa60474f1b19f61c2c396177ec4c54fc61e971"
+    },
+    {
+      "id": "podnews-4d75d33b2f05",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/substack-podcast-tab",
+      "title": "Substack adds a podcast tab to its app",
+      "publishedAt": "2026-09-11T09:28:53.000Z",
+      "passages": 9,
+      "words": 813,
+      "textHash": "bcca7db037449dcd4ce943567cbe09305aca5081"
+    },
+    {
+      "id": "podnews-53c4f354c348",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/hollywood-podcast-studio",
+      "title": "“Cinematic” podcast studio opens in Hollywood",
+      "publishedAt": "2026-09-10T11:22:09.000Z",
+      "passages": 9,
+      "words": 736,
+      "textHash": "daca886bc1bb864f4879fe190b3a1a9a3fb26ea8"
+    },
+    {
+      "id": "podnews-413e143faffc",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/acast-sandberg",
+      "title": "Acast’s big European hire and management re-org",
+      "publishedAt": "2026-09-09T11:40:37.000Z",
+      "passages": 12,
+      "words": 981,
+      "textHash": "e97f27b82f00987ac1a4d389a1b1a69983ce7f28"
+    },
+    {
+      "id": "podnews-89260e867e69",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bobby-bones-10",
+      "title": "Bobby Bones celebrates ten years of podcasting",
+      "publishedAt": "2026-09-08T11:04:00.000Z",
+      "passages": 7,
+      "words": 594,
+      "textHash": "24e1f21713e88a41609fc5b5f58f6e8089d011ad"
+    },
+    {
+      "id": "podnews-311cf66706ca",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/goalhanger-rest-is-fest",
+      "title": "26,000 tickets sold last weekend for Goalhanger’s Fest",
+      "publishedAt": "2026-09-07T11:29:29.000Z",
+      "passages": 10,
+      "words": 919,
+      "textHash": "4bc2b0198ff34df332d3a1df30e72b805066c75f"
+    },
+    {
+      "id": "podnews-ea22bcc05d2b",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-embedded-update",
+      "title": "Apple Podcasts updates embedded player",
+      "publishedAt": "2026-09-04T12:12:53.000Z",
+      "passages": 7,
+      "words": 652,
+      "textHash": "8408917995a57b81cce98e9b2a3540501f25270d"
+    },
+    {
+      "id": "podnews-640d95fd21af",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/the-daily-five-things",
+      "title": "'The Daily' offers five things to know about podcasting",
+      "publishedAt": "2026-09-03T10:13:26.000Z",
+      "passages": 6,
+      "words": 499,
+      "textHash": "7d5ff780369b977a58a424d154ded8db574e8163"
+    },
+    {
+      "id": "podnews-29eebc90df97",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/beyond-audio-baetiong",
+      "title": "Podcasting in 2026 is “beyond audio”",
+      "publishedAt": "2026-09-02T10:10:05.000Z",
+      "passages": 8,
+      "words": 720,
+      "textHash": "47a4f1331d69c1d51b575a3164cea75c39708864"
+    },
+    {
+      "id": "podnews-79633ce46d52",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/one-click-16-directories",
+      "title": "One click to get into 16 podcast directories",
+      "publishedAt": "2026-09-01T10:31:01.000Z",
+      "passages": 8,
+      "words": 744,
+      "textHash": "a12877f8d002d3afda720d0dd128c6db7800c6a7"
+    },
+    {
+      "id": "podnews-c2a0beddce4d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/flightcast-sca",
+      "title": "A big network moves distribution to Flightcast",
+      "publishedAt": "2026-08-31T10:57:46.000Z",
+      "passages": 9,
+      "words": 763,
+      "textHash": "0d48b1973cd07b185f38f7130f4eecdca9de8aee"
+    },
+    {
+      "id": "podnews-361c4133fba5",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/keynotes-pmnyc",
+      "title": "Keynotes announced for Podcast Movement NYC",
+      "publishedAt": "2026-08-28T11:05:15.000Z",
+      "passages": 8,
+      "words": 663,
+      "textHash": "8d06096d1189fc6050cb8aad9832c7ebb96dad3a"
+    },
+    {
+      "id": "podnews-82af44268a88",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/building-in-public",
+      "title": "Building in public: Podsqueeze",
+      "publishedAt": "2026-08-27T11:50:54.000Z",
+      "passages": 5,
+      "words": 446,
+      "textHash": "203c58cafc44868aa2c4ba78eb4359ffc78e5006"
+    },
+    {
+      "id": "podnews-eb59bf20ea68",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/pdocast-ad-spender",
+      "title": "July’s top podcast ad spender",
+      "publishedAt": "2026-08-26T10:47:54.000Z",
+      "passages": 9,
+      "words": 798,
+      "textHash": "9afd81439d106c11a203a37d2928da1e03dfd23d"
+    },
+    {
+      "id": "podnews-4aaec08a7640",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/pmnyc26-schedule",
+      "title": "Podcast Movement NYC releases full schedule",
+      "publishedAt": "2026-08-25T11:15:14.000Z",
+      "passages": 8,
+      "words": 631,
+      "textHash": "9db87c6d74497574595383bf8f46584a1d039d85"
+    },
+    {
+      "id": "podnews-5aa48dde9dbd",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/youtube-kicks-off-podcast",
+      "title": "Turned off: YouTube suddenly pulls podcast",
+      "publishedAt": "2026-08-24T09:39:23.000Z",
+      "passages": 11,
+      "words": 912,
+      "textHash": "5826e6aaa59312067535af7757860cc417b14903"
+    },
+    {
+      "id": "podnews-dea4f7e12063",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/good-news-power",
+      "title": "Good news - the power is with us in podcasting",
+      "publishedAt": "2026-08-21T11:11:54.000Z",
+      "passages": 10,
+      "words": 830,
+      "textHash": "973324299b4fa8c5b01a4deb1afc041d273b36c4"
+    },
+    {
+      "id": "podnews-c74587d49a77",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/flying-this-thing",
+      "title": "Who’s flying this thing: publishers, or ad-tech?",
+      "publishedAt": "2026-08-20T11:19:34.000Z",
+      "passages": 11,
+      "words": 957,
+      "textHash": "de57a83ef2b2f8622cbbd7bccba54b6b53f17243"
+    },
+    {
+      "id": "podnews-4479f6832281",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/ignore-youtube",
+      "title": "Publishers “should ignore” new YouTube view numbers",
+      "publishedAt": "2026-08-19T11:09:15.000Z",
+      "passages": 10,
+      "words": 861,
+      "textHash": "7926b76797ddd99194773128d93372d6857c5fb2"
+    },
+    {
+      "id": "podnews-52e356aa8f42",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/youtube-views-change",
+      "title": "YouTube changes how “views” are calculated",
+      "publishedAt": "2026-08-18T10:50:41.000Z",
+      "passages": 8,
+      "words": 693,
+      "textHash": "a01a3e5e6772fae66a091f980061845485c0b1b9"
+    },
+    {
+      "id": "podnews-d893c09e8cd5",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-unskippable-or-not",
+      "title": "Spotify: unskippable ads for them, skipped ads for us?",
+      "publishedAt": "2026-08-17T11:15:36.000Z",
+      "passages": 8,
+      "words": 750,
+      "textHash": "c5c4ae0901af5f1210bdf9a19b9386a15cf9a9ba"
+    },
+    {
+      "id": "podnews-ee03cd9d694a",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bush-deep-japan",
+      "title": "Podcast causes diplomatic incident",
+      "publishedAt": "2026-08-14T10:53:37.000Z",
+      "passages": 6,
+      "words": 541,
+      "textHash": "d329ff41b6ee4913f0869944a9032f41362b5eee"
+    },
+    {
+      "id": "podnews-ac483dc26f38",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/pm-nyc-first-speaker-list",
+      "title": "Podcast Movement NYC reveals first set of speakers",
+      "publishedAt": "2026-08-13T10:16:19.000Z",
+      "passages": 7,
+      "words": 599,
+      "textHash": "4c2a53fe312667e336b91201c0d9f6cbf9e7c14e"
+    },
+    {
+      "id": "podnews-77fd91af01e3",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/acast-bv",
+      "title": "Acast acquires Backyard Ventures",
+      "publishedAt": "2026-08-12T10:30:41.000Z",
+      "passages": 6,
+      "words": 499,
+      "textHash": "00727c00ebbad6932825ee96735371e02fc4afb5"
+    },
+    {
+      "id": "podnews-cac9d833c0f7",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/youtube-qualification",
+      "title": "Locked out: YouTube changes qualification for ad revenue",
+      "publishedAt": "2026-08-11T08:33:30.000Z",
+      "passages": 8,
+      "words": 648,
+      "textHash": "af392f911061533dfb4a6f38331bf22bb3d9540e"
+    },
+    {
+      "id": "podnews-7fa2e3110d78",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/video-monetisation",
+      "title": "Now anyone can earn from Apple Podcasts video",
+      "publishedAt": "2026-08-10T07:52:41.000Z",
+      "passages": 5,
+      "words": 426,
+      "textHash": "1e27c72abba0865a316ebebd95a6cb8a554264de"
+    },
+    {
+      "id": "podnews-3ea989a6da83",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/cumulus-cuts",
+      "title": "Storm clouds at Cumulus Podcast Network",
+      "publishedAt": "2026-08-07T08:49:17.000Z",
+      "passages": 7,
+      "words": 572,
+      "textHash": "80e3f4e34fb87879531c22d0b8bfb3f243240a21"
+    },
+    {
+      "id": "podnews-568ffcbb863d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-tv-consumption",
+      "title": "13% now consume podcasts most on the TV",
+      "publishedAt": "2026-08-06T11:31:44.000Z",
+      "passages": 10,
+      "words": 846,
+      "textHash": "05cc7b8a832163672b095f0d48c34da124766566"
+    },
+    {
+      "id": "podnews-44a7fbb9c46c",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/acast-buzzsprout-video",
+      "title": "Acast and Buzzsprout both enhance video offerings",
+      "publishedAt": "2026-08-05T10:46:31.000Z",
+      "passages": 12,
+      "words": 1039,
+      "textHash": "e63b30a917037a889071f54968367b8a870f3e7c"
+    },
+    {
+      "id": "podnews-03777cbdd7cd",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-skip-ahead",
+      "title": "EXCLUSIVE: Spotify threatens podcasting with ad-skipping tool",
+      "publishedAt": "2026-08-04T08:58:00.000Z",
+      "passages": 6,
+      "words": 492,
+      "textHash": "3ab7888e42b391e2f1ceb4e0918a1d1bc2ed904e"
+    },
+    {
+      "id": "podnews-6071001a0e8d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/eu-ai-act",
+      "title": "The EU Artificial Intelligence Act becomes law",
+      "publishedAt": "2026-08-03T11:11:33.000Z",
+      "passages": 10,
+      "words": 820,
+      "textHash": "11c61da4d51dca1b159b3ee2b4877c2baa81e198"
+    },
+    {
+      "id": "podnews-a952124fb3e1",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/highest-paid-podcasters",
+      "title": "The highest-paid podcasters",
+      "publishedAt": "2026-07-31T10:21:11.000Z",
+      "passages": 8,
+      "words": 656,
+      "textHash": "917f2e3b9513fd34cb3c35ba8dc9e49bac358a4a"
+    },
+    {
+      "id": "podnews-1f68dbec8d03",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-newsletters",
+      "title": "Want to grow your podcast? Get one of these",
+      "publishedAt": "2026-07-30T11:38:00.000Z",
+      "passages": 8,
+      "words": 679,
+      "textHash": "d38849903296a9d66f9adc8e12520ce528f0ef88"
+    },
+    {
+      "id": "podnews-326888f9c9a6",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/canadian-audio-listening",
+      "title": "How Canadians listen to audio",
+      "publishedAt": "2026-07-29T10:15:01.000Z",
+      "passages": 9,
+      "words": 776,
+      "textHash": "92a7f30c7591ad862f1c2f5482f5091ae0e29b3f"
+    },
+    {
+      "id": "podnews-2dd3e22922a1",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/ads-wrong-categories-check",
+      "title": "Checking ads aren’t disguised as something else",
+      "publishedAt": "2026-07-28T10:00:00.000Z",
+      "passages": 9,
+      "words": 739,
+      "textHash": "8aa35ea8719c35d3f6d82ce81b9fa98da19a2e6e"
+    },
+    {
+      "id": "podnews-23da8a4e8418",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/cheerful-earful-26-launch-2",
+      "title": "Cheerful Earful to bring funny back",
+      "publishedAt": "2026-07-27T11:31:53.000Z",
+      "passages": 14,
+      "words": 1213,
+      "textHash": "0d07a7b0ff2db8a48993fe86d8ab092bd9c45f32"
+    },
+    {
+      "id": "podnews-15bba0b82d0e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/amp-accords-definition-released",
+      "title": "AMP Accords released, including podcast definition",
+      "publishedAt": "2026-07-24T11:01:46.000Z",
+      "passages": 13,
+      "words": 1111,
+      "textHash": "5128af69e95ccc2f25fd391b6e3d00064936b940"
+    },
+    {
+      "id": "podnews-7e0aae99f2ca",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/acast-q2-financials",
+      "title": "Acast shows strong sales growth",
+      "publishedAt": "2026-07-23T12:03:53.000Z",
+      "passages": 7,
+      "words": 596,
+      "textHash": "0ecaa3f81db4252f1a2a96f5b0e99e2cee258e14"
+    },
+    {
+      "id": "podnews-5cde676f3f37",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/skipping-ad-player",
+      "title": "Another app promises to cut out the ads",
+      "publishedAt": "2026-07-22T10:41:03.000Z",
+      "passages": 9,
+      "words": 793,
+      "textHash": "0a30cedc4b32ff87915a0ddd300de5a4c6767f56"
+    },
+    {
+      "id": "podnews-9a566c927238",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/iab-v23-public",
+      "title": "IAB to release v2.3 of measurement guidelines",
+      "publishedAt": "2026-07-21T11:20:56.000Z",
+      "passages": 9,
+      "words": 752,
+      "textHash": "db3844d0a640e2ae4887e6345083eff12a9a0905"
+    },
+    {
+      "id": "podnews-9a5bb11b1a9e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/top-50-podcasts-q226",
+      "title": "The top 50 podcasts in the US",
+      "publishedAt": "2026-07-20T10:14:52.000Z",
+      "passages": 13,
+      "words": 1105,
+      "textHash": "5ec9abf8af3e22e49220647e8665ad3d59499d3e"
+    },
+    {
+      "id": "podnews-73687b628316",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/audio-foundation-nielsen",
+      "title": "Audio: the “foundation” of podcasting",
+      "publishedAt": "2026-07-17T09:32:06.000Z",
+      "passages": 9,
+      "words": 773,
+      "textHash": "afe18061e205bedb70fc299552efdec1f72fcef6"
+    },
+    {
+      "id": "podnews-f7dc2e411cb3",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/youtube-insights",
+      "title": "Platform insights for YouTube",
+      "publishedAt": "2026-07-16T12:39:58.000Z",
+      "passages": 7,
+      "words": 571,
+      "textHash": "da002cf1525c792a90b28466a238b4c24e800ea3"
+    },
+    {
+      "id": "podnews-7e2b0a3bc152",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/listeners-prefer-ai",
+      "title": "Listeners prefer AI voices, claim two studies",
+      "publishedAt": "2026-07-15T10:01:23.000Z",
+      "passages": 12,
+      "words": 1043,
+      "textHash": "9830b57e6dd6fcc57f460fb01788338a30155835"
+    },
+    {
+      "id": "podnews-332103da2992",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/interest-in-podcast-ads",
+      "title": "Interest in podcast advertising hits twelve year high",
+      "publishedAt": "2026-07-14T06:13:30.000Z",
+      "passages": 8,
+      "words": 690,
+      "textHash": "d3414cd0d0eef1d3a5376cc902250e8abbb60264"
+    },
+    {
+      "id": "podnews-1e33b9ace23c",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/daylight-media-maher",
+      "title": "Bill Maher signs with Daylight Media",
+      "publishedAt": "2026-07-13T10:55:12.000Z",
+      "passages": 13,
+      "words": 1148,
+      "textHash": "9e7552393d71d9df90a51d8b49b8b8308b998191"
+    },
+    {
+      "id": "podnews-ccfb34479c71",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/demos-plus-mismatch",
+      "title": "Are podcast advertisers missing a trick?",
+      "publishedAt": "2026-07-10T10:55:26.000Z",
+      "passages": 9,
+      "words": 747,
+      "textHash": "0643a6ddee08811f75b0df980d3e067bbd4473ec"
+    },
+    {
+      "id": "podnews-5b66068da428",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/youtube-spotify-uk-pref",
+      "title": "Youtube overtakes Spotify in the UK for podcasts",
+      "publishedAt": "2026-07-09T12:06:40.000Z",
+      "passages": 10,
+      "words": 869,
+      "textHash": "3d98228805ec9daa50468a263ebb9c2aacf8c720"
+    },
+    {
+      "id": "podnews-c22706b03c20",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-amazon-dsp",
+      "title": "Spotify podcast ads get delivered by Amazon",
+      "publishedAt": "2026-07-08T11:09:11.000Z",
+      "passages": 8,
+      "words": 710,
+      "textHash": "bb7b83af585ffb1130420325f97f8f3bf72d10be"
+    },
+    {
+      "id": "podnews-8ec0a146aae2",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-movement-nyc-voting",
+      "title": "Voting opens for Podcast Movement sessions",
+      "publishedAt": "2026-07-07T12:05:00.000Z",
+      "passages": 8,
+      "words": 678,
+      "textHash": "0f4e65dea3b653b1be35466125d1f374d6450add"
+    },
+    {
+      "id": "podnews-b13d9d5fb1d1",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bpa-longlist-26",
+      "title": "Who’s in the British Podcast Awards “longlist”?",
+      "publishedAt": "2026-07-06T12:13:01.000Z",
+      "passages": 10,
+      "words": 889,
+      "textHash": "156573a1d46c057b8cdc51abba2c620fcbb3c23d"
+    },
+    {
+      "id": "podnews-b03950b06fdd",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bad-blood",
+      "title": "Jamie East has bad blood",
+      "publishedAt": "2026-07-03T10:16:14.000Z",
+      "passages": 6,
+      "words": 471,
+      "textHash": "eda9192c917fdf04f741008d8e1ed4a9181934a4"
+    },
+    {
+      "id": "podnews-a9cf3c38532e",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/who-listens",
+      "title": "Who listens to podcasts? Best not to assume",
+      "publishedAt": "2026-07-02T08:56:00.000Z",
+      "passages": 7,
+      "words": 610,
+      "textHash": "0fdb1f71d6ef20baf1a76b73420674468731c6c0"
+    },
+    {
+      "id": "podnews-d64336507553",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/riverside-2",
+      "title": "A new Riverside",
+      "publishedAt": "2026-07-01T10:34:47.000Z",
+      "passages": 10,
+      "words": 842,
+      "textHash": "76e594d77e5dd0d2295ee915dcec9eb8bf84fed2"
+    },
+    {
+      "id": "podnews-d44bd46307b4",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/powerup-july",
+      "title": "Power-up your podcast in July",
+      "publishedAt": "2026-06-30T10:19:54.000Z",
+      "passages": 10,
+      "words": 846,
+      "textHash": "927343356f4856e956dfb52f611f210c2eef54b6"
+    },
+    {
+      "id": "podnews-9c6efcf712e4",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-atlas-multiplatform",
+      "title": "Multiplatform podcasting",
+      "publishedAt": "2026-06-29T12:59:24.000Z",
+      "passages": 8,
+      "words": 684,
+      "textHash": "9afa0233d852a52d67d89e75fcaba30c7d05a902"
+    },
+    {
+      "id": "podnews-04c419ef80d7",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/otonal-localization",
+      "title": "Companies to get help with Japanese podcasts",
+      "publishedAt": "2026-06-26T11:43:10.000Z",
+      "passages": 8,
+      "words": 695,
+      "textHash": "c03548d5802307d3aba910ec1b444f194f1f183a"
+    },
+    {
+      "id": "podnews-207909e9b1fe",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/captivate-monetisation-2",
+      "title": "Captivate turns on monetisation options",
+      "publishedAt": "2026-06-25T11:34:35.000Z",
+      "passages": 7,
+      "words": 594,
+      "textHash": "c2080a3cc07836593963ae560cc8bca8dcae5350"
+    },
+    {
+      "id": "podnews-092e8bc46b62",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/crowdfunded-two-hundred-grand",
+      "title": "The podcast crowdfunded for $200,000",
+      "publishedAt": "2026-06-24T12:11:45.000Z",
+      "passages": 9,
+      "words": 809,
+      "textHash": "cfc7a854cae0f0813ccb3d893180170142d429ef"
+    },
+    {
+      "id": "podnews-24136f454ac7",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/netflix-podcasts-engagement",
+      "title": "Netflix podcasts are “low engagement”",
+      "publishedAt": "2026-06-23T11:11:18.000Z",
+      "passages": 9,
+      "words": 786,
+      "textHash": "6244f8860a7b4a22254aba803668792becb0a2d5"
+    },
+    {
+      "id": "podnews-bf618de15671",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-measurement-benchmark",
+      "title": "How many buy from podcast ads?",
+      "publishedAt": "2026-06-22T08:42:33.000Z",
+      "passages": 11,
+      "words": 942,
+      "textHash": "8d76560340070c390bb41e780e3ff96c87ef4a42"
+    },
+    {
+      "id": "podnews-5a9a59037f56",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-discovery-sp-jar",
+      "title": "How listeners find new shows",
+      "publishedAt": "2026-06-19T11:29:18.000Z",
+      "passages": 9,
+      "words": 740,
+      "textHash": "e0bac2326d4bfab4b6f6ee7e30ae2e7f0b098158"
+    },
+    {
+      "id": "podnews-fe5a743a5c86",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/amp-member",
+      "title": "A new AMP member",
+      "publishedAt": "2026-06-18T11:05:49.000Z",
+      "passages": 8,
+      "words": 705,
+      "textHash": "dc4aed328cce3d61f3cee282dfdaa23895acc5d8"
+    },
+    {
+      "id": "podnews-9425cc98ba38",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/canada-triton-report-4",
+      "title": "Highest ever number of Canadian podcast listeners",
+      "publishedAt": "2026-06-17T10:59:16.000Z",
+      "passages": 8,
+      "words": 665,
+      "textHash": "f90ef8948dea6c1feb0858f00dbff49e5e5895e5"
+    },
+    {
+      "id": "podnews-9cf73ddeec7f",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/total-hours-podcasts-26",
+      "title": "Americans are spending longer with podcasts",
+      "publishedAt": "2026-06-16T10:38:43.000Z",
+      "passages": 10,
+      "words": 890,
+      "textHash": "82fe87a02f4d374379ebde4b5bff44827e678cfe"
+    },
+    {
+      "id": "podnews-4ddcdcd3f0ff",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/30-60-threshold",
+      "title": "Podcast analytics: 30 or 60 seconds? Does it matter?",
+      "publishedAt": "2026-06-15T09:46:29.000Z",
+      "passages": 12,
+      "words": 1028,
+      "textHash": "922000705c860fbf08fec4ab44abb985cc4c9db1"
+    },
+    {
+      "id": "podnews-e910b2c3894a",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-amp-play",
+      "title": "Spotify redefines a “play”",
+      "publishedAt": "2026-06-12T12:16:37.000Z",
+      "passages": 11,
+      "words": 913,
+      "textHash": "bd0713b5a4ce40e2ec9749c1bdbc7ea9101037ad"
+    },
+    {
+      "id": "podnews-14616200e699",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/risk-takers",
+      "title": "The risk takers in podcasting",
+      "publishedAt": "2026-06-11T11:22:42.000Z",
+      "passages": 6,
+      "words": 510,
+      "textHash": "b77adde6d1c28d7f42e79bdf9664b4fdce72a360"
+    },
+    {
+      "id": "podnews-98df58ac5115",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-podcasts-tv-mac",
+      "title": "Apple Podcasts video to be on tvOS and macOS",
+      "publishedAt": "2026-06-10T10:38:33.000Z",
+      "passages": 13,
+      "words": 1103,
+      "textHash": "055bb8537c8c6247582713cb401bbe29cc8b3103"
+    },
+    {
+      "id": "podnews-f97ec4a7d2f9",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/successful-branded-podcast",
+      "title": "The world’s most successful branded podcast?",
+      "publishedAt": "2026-06-09T10:30:15.000Z",
+      "passages": 8,
+      "words": 688,
+      "textHash": "3fb285aac64cc72a6d7f409efd485e282c974e69"
+    },
+    {
+      "id": "podnews-f0014946f4a7",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bumper-free",
+      "title": "Bumper’s measurement dashboard goes free",
+      "publishedAt": "2026-06-08T10:25:55.000Z",
+      "passages": 9,
+      "words": 816,
+      "textHash": "1574bdc74b150b06ea0f5048d0bb06c713f38076"
+    },
+    {
+      "id": "podnews-dba5458b64a9",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/fastest-growing-goalhanger",
+      "title": "Goalhanger becomes Britain’s fastest-growing company",
+      "publishedAt": "2026-06-05T06:00:00.000Z",
+      "passages": 7,
+      "words": 580,
+      "textHash": "a91c4cb95087ac34ee16ba9a3a54856856f4325f"
+    },
+    {
+      "id": "podnews-6ed264cf27fe",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-shoes",
+      "title": "Podcast merch reaches New Heights",
+      "publishedAt": "2026-06-04T02:26:50.000Z",
+      "passages": 8,
+      "words": 715,
+      "textHash": "853d18f564d9b009a662072ecc90534899ec7b10"
+    },
+    {
+      "id": "podnews-f782b4e7f29c",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-history",
+      "title": "Apple history podcast hits $60,000 funding in less than a day",
+      "publishedAt": "2026-06-03T09:14:08.000Z",
+      "passages": 8,
+      "words": 677,
+      "textHash": "074976e1f1d67cee4dd96c03e68f06ad5e9b7b32"
+    },
+    {
+      "id": "podnews-1303557865ef",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcasting-cooked",
+      "title": "Is podcasting “cooked”?",
+      "publishedAt": "2026-06-02T01:59:34.000Z",
+      "passages": 6,
+      "words": 469,
+      "textHash": "1f18fcb75d7730ebf88f403b5fcf6d12a554840e"
+    },
+    {
+      "id": "podnews-0466045c97bb",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/trailers-that-work",
+      "title": "Webinar to uncover what works in a podcast trailer",
+      "publishedAt": "2026-06-01T10:04:30.000Z",
+      "passages": 11,
+      "words": 979,
+      "textHash": "fc503a6562ab4fb641038b5e46e8aad1bae5d5d3"
+    },
+    {
+      "id": "podnews-d14aed10c1f9",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-measurement-broken",
+      "title": "Podcast advertising measurement “is broken”",
+      "publishedAt": "2026-05-29T09:02:27.000Z",
+      "passages": 9,
+      "words": 813,
+      "textHash": "c20cbd3d7a05529185a394e69ac974f33ef7c4d3"
+    },
+    {
+      "id": "podnews-8fc2e20e7dd3",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/smart-tv-uk",
+      "title": "Brits love podcasts on smart TVs",
+      "publishedAt": "2026-05-28T11:06:21.000Z",
+      "passages": 8,
+      "words": 673,
+      "textHash": "81328877f2f3e140a4e2f828fe6ae92a2a80f9c7"
+    },
+    {
+      "id": "podnews-53c890ef9ed3",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/charge-for-podcast-video",
+      "title": "Now you can charge for video",
+      "publishedAt": "2026-05-27T12:18:09.000Z",
+      "passages": 8,
+      "words": 729,
+      "textHash": "bec4a0b4403f11fe1bc2fc5dd7e1753356626b78"
+    },
+    {
+      "id": "podnews-515eca79167a",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/goalhanger-ventures-investment",
+      "title": "Goalhanger invests in creators",
+      "publishedAt": "2026-05-26T09:05:40.000Z",
+      "passages": 5,
+      "words": 373,
+      "textHash": "c451bcc30c81cbcc9f0b9235fc06799fd4cde069"
+    },
+    {
+      "id": "podnews-1eabcfe8d081",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/uk-podcast-metrics-consolidation",
+      "title": "The biggest shows become bigger still",
+      "publishedAt": "2026-05-25T10:43:35.000Z",
+      "passages": 10,
+      "words": 900,
+      "textHash": "ac93b10e54af455e8017ec2627c76e62ee153add"
+    },
+    {
+      "id": "podnews-148f36104931",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-investor-day26",
+      "title": "New podcast features from Spotify",
+      "publishedAt": "2026-05-22T09:59:31.000Z",
+      "passages": 13,
+      "words": 1127,
+      "textHash": "1b4a1d6d694c597765b2dd1539eb890297b6069e"
+    },
+    {
+      "id": "podnews-6cf50268fe61",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/global-podcast-revenue",
+      "title": "Global podcast revenue rises to $9.2bn",
+      "publishedAt": "2026-05-21T08:59:38.000Z",
+      "passages": 5,
+      "words": 459,
+      "textHash": "e84c953f2337cda4dbce25461035c55d9c8897df"
+    },
+    {
+      "id": "podnews-d4cc6c0fc76f",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podnews-report-card-unveiled",
+      "title": "Podnews Report Card unveiled at The Podcast Show",
+      "publishedAt": "2026-05-20T09:42:13.000Z",
+      "passages": 7,
+      "words": 568,
+      "textHash": "83320aa03fb237fcf3c960a0016503de95105215"
+    },
+    {
+      "id": "podnews-cdb093c100e9",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/blubrry-podpage-podcast",
+      "title": "Blubrry gives all its podcasters a new Podpage",
+      "publishedAt": "2026-05-19T10:23:47.000Z",
+      "passages": 8,
+      "words": 718,
+      "textHash": "b2e7ddcd22714c41b43243c4a0fbd4b95d95e0dd"
+    },
+    {
+      "id": "podnews-6485e34b5a37",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-show-london-full-speakers",
+      "title": "The Podcast Show reveals full speaker list",
+      "publishedAt": "2026-05-18T11:56:30.000Z",
+      "passages": 10,
+      "words": 852,
+      "textHash": "0658afe3c81f8dd165ecae5a9ec87cb8f1f6bbfc"
+    },
+    {
+      "id": "podnews-5decb0b637f2",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-video-apple-podcasts",
+      "title": "Spotify to support HLS video for Apple Podcasts",
+      "publishedAt": "2026-05-15T10:06:01.000Z",
+      "passages": 8,
+      "words": 712,
+      "textHash": "aaba65d8a79c2eb5dbb3126dd4a1a141605104de"
+    },
+    {
+      "id": "podnews-c1069d670868",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/paul-mccartney",
+      "title": "The Rest Is… Sir Paul McCartney",
+      "publishedAt": "2026-05-14T10:50:23.000Z",
+      "passages": 8,
+      "words": 660,
+      "textHash": "1e5825120c69571a271b41160d9ec46f4077d7c8"
+    },
+    {
+      "id": "podnews-cf853139dc6d",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/amazon-music-video",
+      "title": "Exclusive: Amazon Music delivers video podcasts",
+      "publishedAt": "2026-05-13T11:20:59.000Z",
+      "passages": 10,
+      "words": 858,
+      "textHash": "ac53139914736b89e066ca21e3b30497ba2fecd9"
+    },
+    {
+      "id": "podnews-804bf39de4e5",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/oprah-show-artemis-ii",
+      "title": "Oprah’s next podcast guests are out of this world",
+      "publishedAt": "2026-05-12T09:28:02.000Z",
+      "passages": 14,
+      "words": 1182,
+      "textHash": "23ba87f6dcf52704433dc6dc07f21cebc2a887d7"
+    },
+    {
+      "id": "podnews-ee6b32d880d8",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podcast-review-daylight-acquisition",
+      "title": "Daylight comes for 'Podcast Review'",
+      "publishedAt": "2026-05-11T10:45:19.000Z",
+      "passages": 10,
+      "words": 885,
+      "textHash": "7af4fb88edfeea980a82a88abdf26645d3e1fc06"
+    },
+    {
+      "id": "podnews-3d3f8114e55b",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/bipoc-creators",
+      "title": "BIPOC Podcast Creators closes",
+      "publishedAt": "2026-05-08T12:00:19.000Z",
+      "passages": 9,
+      "words": 729,
+      "textHash": "d1eaad065dde434dee43f7698c985707cfa35f56"
+    },
+    {
+      "id": "podnews-808924d99e20",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-video-lockin",
+      "title": "Beware Spotify's video lock-in",
+      "publishedAt": "2026-05-07T11:37:15.000Z",
+      "passages": 9,
+      "words": 791,
+      "textHash": "034e3ac7296a09d2e435b1c357575c50817537ad"
+    },
+    {
+      "id": "podnews-9b459df59954",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/captivate-apple-video",
+      "title": "Captivate launches Apple Podcasts video",
+      "publishedAt": "2026-05-06T11:37:00.000Z",
+      "passages": 8,
+      "words": 677,
+      "textHash": "e7910f70a1e493c6e0c127019d846ef7e82d8e1a"
+    },
+    {
+      "id": "podnews-0937fb8309e2",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/podigee-video",
+      "title": "Video podcasting: Podigee launches all three",
+      "publishedAt": "2026-05-05T10:00:13.000Z",
+      "passages": 10,
+      "words": 833,
+      "textHash": "c3944f8b62aca499a42c585694d4c4c6ee71d397"
+    },
+    {
+      "id": "podnews-c0c942d1c715",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/buzzsprout-launches-apple-video",
+      "title": "Buzzsprout launches Apple Podcasts video distribution",
+      "publishedAt": "2026-05-04T11:42:01.000Z",
+      "passages": 9,
+      "words": 786,
+      "textHash": "05bae28c2c796a4899095f66bdcda4341c3fc263"
+    },
+    {
+      "id": "podnews-913766e0feec",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/apple-financials-q226",
+      "title": "Podcasts help Apple’s figures",
+      "publishedAt": "2026-05-01T12:17:11.000Z",
+      "passages": 10,
+      "words": 824,
+      "textHash": "3bee46544e380e64d0e3eb9f8d5073bc5b053ad7"
+    },
+    {
+      "id": "podnews-d616994875cb",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/acast-mel-c",
+      "title": "Mel C is first guest at Acast’s new Sydney studio",
+      "publishedAt": "2026-04-30T11:59:09.000Z",
+      "passages": 6,
+      "words": 521,
+      "textHash": "97c91ece24c8571f34b60e9c3207072a0454d39d"
+    },
+    {
+      "id": "podnews-bcf1872821d8",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/pittman-charlamagne",
+      "title": "Bob Pittman quizzes Charlamagne tha God at POSSIBLE",
+      "publishedAt": "2026-04-29T10:47:56.000Z",
+      "passages": 10,
+      "words": 830,
+      "textHash": "05910372e780c2dfacb303c6aafec18a7dab33b0"
+    },
+    {
+      "id": "podnews-f4ebce252764",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/black-effect-2026-festival",
+      "title": "The Black Effect Podcast Festival: “create with purpose”",
+      "publishedAt": "2026-04-28T09:57:43.000Z",
+      "passages": 7,
+      "words": 593,
+      "textHash": "21669bb43af05af00c136023c7eaa532faf323e5"
+    },
+    {
+      "id": "podnews-63837d6e7944",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/spotify-promote-podcasts",
+      "title": "Tips from Spotify’s editorial team to promote your show",
+      "publishedAt": "2026-04-27T09:54:55.000Z",
+      "passages": 11,
+      "words": 934,
+      "textHash": "d214c4d7b178248033e951b359d341003c5e2bcd"
+    },
+    {
+      "id": "podnews-f0ac2f1d8ab9",
+      "feed": "podnews",
+      "episodeKey": "https://podnews.net/update/tv-ad-podcast-app",
+      "title": "New TV ad showcases podcast app",
+      "publishedAt": "2026-04-24T11:43:10.000Z",
+      "passages": 10,
+      "words": 891,
+      "textHash": "8742850bdfc229f889347da6b181bc2772fb8d6d"
+    },
+    {
+      "id": "buzzcast-06e6c563192b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-20081610",
+      "title": "Rodecaster Studio Review For Faster Podcast Editing",
+      "publishedAt": "2026-11-13T13:00:00.000Z",
+      "passages": 34,
+      "words": 2960,
+      "textHash": "f985162b1b86f185c1819eae943d60b22169a671"
+    },
+    {
+      "id": "buzzcast-f0d9e21f3584",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-20079447",
+      "title": "Can AI Find Your Podcast? A Real-World AEO Test",
+      "publishedAt": "2026-11-06T13:00:00.000Z",
+      "passages": 140,
+      "words": 12819,
+      "textHash": "8370c63b83d5c1b125c1f3a5718089df267fbc18"
+    },
+    {
+      "id": "buzzcast-bf13b171912a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-20042854",
+      "title": "Your Podcast Idea Doesn’t Have To Be Perfect To Get Started",
+      "publishedAt": "2026-10-30T12:00:00.000Z",
+      "passages": 26,
+      "words": 2461,
+      "textHash": "b73b4a2301aeb009f50aaf6ec3f3b745d75c8600"
+    },
+    {
+      "id": "buzzcast-c897e6ba27e3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-20004945",
+      "title": "Why Your Podcast Stats Don't Add Up (And What Metrics Actually Matter)",
+      "publishedAt": "2026-10-23T12:00:00.000Z",
+      "passages": 150,
+      "words": 13555,
+      "textHash": "f0e1be6dfd97acf32c80c5a02c2f8509defc650c"
+    },
+    {
+      "id": "buzzcast-1bfa31d39d26",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19972692",
+      "title": "Buzzsprout Gets A Dark Side",
+      "publishedAt": "2026-10-16T12:00:00.000Z",
+      "passages": 32,
+      "words": 2761,
+      "textHash": "4d636d9667545d90f69f7f6addee80b55bcf090f"
+    },
+    {
+      "id": "buzzcast-1f101dd97ccb",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19932962",
+      "title": "These Podcasting Features Will Save You So Much Time",
+      "publishedAt": "2026-10-09T12:00:00.000Z",
+      "passages": 95,
+      "words": 8785,
+      "textHash": "e398941876795c4e29e6a15e60af67b0c06cd533"
+    },
+    {
+      "id": "buzzcast-e381023caceb",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19896240",
+      "title": "How Teens Turn Podcast Episodes Into Secret Chat Rooms",
+      "publishedAt": "2026-10-02T12:00:00.000Z",
+      "passages": 32,
+      "words": 2916,
+      "textHash": "58bb0a7feaf716b367d12ae1ab155b1e5ff16d37"
+    },
+    {
+      "id": "buzzcast-5a74e17521a2",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19861008",
+      "title": "Keeping The Indie Spirit Alive As Podcasting Grows",
+      "publishedAt": "2026-09-25T12:00:00.000Z",
+      "passages": 132,
+      "words": 12056,
+      "textHash": "b6c8b5af6a4b7a7fc08f50b6c1598ce10bd56311"
+    },
+    {
+      "id": "buzzcast-3e5c774b9b05",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19813264",
+      "title": "We Built Our Own Reliable Remote Recording Software",
+      "publishedAt": "2026-09-18T12:00:00.000Z",
+      "passages": 53,
+      "words": 4718,
+      "textHash": "38bb2d533074baf8781c957692b56c88aaa33998"
+    },
+    {
+      "id": "buzzcast-8d2ed538b618",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19782308",
+      "title": "Turn Your Best Episodes Into A Conference Talk",
+      "publishedAt": "2026-09-11T12:00:00.000Z",
+      "passages": 102,
+      "words": 9249,
+      "textHash": "0d50f9462da0e0e6fcc33d0836bc663fc14e0823"
+    },
+    {
+      "id": "buzzcast-0fa5ab752400",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19744925",
+      "title": "Reach More Podcast Listeners With One Click!",
+      "publishedAt": "2026-09-04T12:00:00.000Z",
+      "passages": 38,
+      "words": 3359,
+      "textHash": "7a7b5132f442b060298617975f3dd04eb814aeac"
+    },
+    {
+      "id": "buzzcast-77968ba53c2d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19713920",
+      "title": "The Unexpected Ways Podcasting Changes Your Life",
+      "publishedAt": "2026-08-28T12:00:00.000Z",
+      "passages": 101,
+      "words": 8931,
+      "textHash": "282c45d6003c689890771451a039e92950b8358f"
+    },
+    {
+      "id": "buzzcast-613cd19d111e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19605730",
+      "title": "How Algorithms Are Making Podcasts Boring",
+      "publishedAt": "2026-08-21T12:00:00.000Z",
+      "passages": 29,
+      "words": 2612,
+      "textHash": "4c72f19df302759b307f90f597e70a66d1f052b1"
+    },
+    {
+      "id": "buzzcast-eedbeb611af3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19645324",
+      "title": "Spotify Is Skipping Your Ads, But Is That Bad For Podcasting?",
+      "publishedAt": "2026-08-14T12:00:00.000Z",
+      "passages": 111,
+      "words": 10006,
+      "textHash": "8c8ff9b671a9ce79c74dbc5b2d6e9d796e6becf7"
+    },
+    {
+      "id": "buzzcast-0a62173ddab9",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19611226",
+      "title": "Publish Video Podcasts To Spotify And YouTube",
+      "publishedAt": "2026-08-07T16:00:00.000Z",
+      "passages": 25,
+      "words": 2299,
+      "textHash": "b5d1e38b684469f5dea05000bdf8194f0ec373b7"
+    },
+    {
+      "id": "buzzcast-61062eed29e0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19565923",
+      "title": "How to Script a Podcast Without Sounding Scripted",
+      "publishedAt": "2026-07-31T12:00:00.000Z",
+      "passages": 112,
+      "words": 10223,
+      "textHash": "774eb47db6caf73c6d934806644f09551083e88b"
+    },
+    {
+      "id": "buzzcast-ebbf4292d080",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19535376",
+      "title": "The Secret To Reaching 800 Episodes: Fix Whatever Causes Burnout",
+      "publishedAt": "2026-07-24T12:00:00.000Z",
+      "passages": 31,
+      "words": 2787,
+      "textHash": "4222f9cbd4ac21082df69f4d7c5391857411b51e"
+    },
+    {
+      "id": "buzzcast-a4f2d9dd97db",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19506076",
+      "title": "Are These 5 Podcast Choices Costing You Listeners? with Courtney Elmer",
+      "publishedAt": "2026-07-17T12:00:00.000Z",
+      "passages": 152,
+      "words": 13953,
+      "textHash": "f8eedcc15a7fb3e7a274020a3f937ae46c31f55b"
+    },
+    {
+      "id": "buzzcast-8124daf42830",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19472389",
+      "title": "Why We Took Our Show Off Spotify And What Brought Us Back",
+      "publishedAt": "2026-07-10T12:00:00.000Z",
+      "passages": 39,
+      "words": 3678,
+      "textHash": "c2fc8390af2b3248df647199e38147aa94c34ebf"
+    },
+    {
+      "id": "buzzcast-d394cb8c1d92",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19438981",
+      "title": "Managing Listener Feedback And Criticism",
+      "publishedAt": "2026-07-03T12:00:00.000Z",
+      "passages": 120,
+      "words": 10831,
+      "textHash": "18b58b0319baa56db5b08f809e2c8130c052f9d8"
+    },
+    {
+      "id": "buzzcast-60191b390c96",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19402606",
+      "title": "Is Video Podcasting Hard? What We Learned After One Month",
+      "publishedAt": "2026-06-26T12:00:00.000Z",
+      "passages": 48,
+      "words": 4351,
+      "textHash": "79bea7866b9ee57f04d47b004e0b7e70ec000267"
+    },
+    {
+      "id": "buzzcast-0935e3d6f325",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19370303",
+      "title": "How to Find the Right Podcast Co-Host",
+      "publishedAt": "2026-06-19T12:00:00.000Z",
+      "passages": 166,
+      "words": 14934,
+      "textHash": "e4e2cf42bd12f24359aa26726352226e5673a400"
+    },
+    {
+      "id": "buzzcast-74b836a70aa1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19326797",
+      "title": "Apple Is Giving Listeners More Ways To Discover Your Show",
+      "publishedAt": "2026-06-12T12:00:00.000Z",
+      "passages": 37,
+      "words": 3329,
+      "textHash": "26a7126465240e2e7a77867372bbccdef1c75db1"
+    },
+    {
+      "id": "buzzcast-c121b3d66414",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19296533",
+      "title": "Is It Time For You To Start Another Podcast? ",
+      "publishedAt": "2026-06-05T12:00:00.000Z",
+      "passages": 117,
+      "words": 10624,
+      "textHash": "32ba368c7592cb146ce964769cb36abbb2b7b000"
+    },
+    {
+      "id": "buzzcast-a392fa029911",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19250882",
+      "title": "Just Because It's Audio Doesn't Make It A Podcast",
+      "publishedAt": "2026-05-29T12:00:00.000Z",
+      "passages": 40,
+      "words": 3730,
+      "textHash": "af728c473bfbebf9bf215796dec95f0bc24b6868"
+    },
+    {
+      "id": "buzzcast-1bcc9e3039b1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19218863",
+      "title": "How To Get Booked On Podcasts with Alex Sanfilippo",
+      "publishedAt": "2026-05-22T12:00:00.000Z",
+      "passages": 162,
+      "words": 14675,
+      "textHash": "e6736f0a971cfaa16449aa8368928092f9d8a83a"
+    },
+    {
+      "id": "buzzcast-1d54eb9a555b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19172092",
+      "title": "The Hidden Value Of A Small Podcast",
+      "publishedAt": "2026-05-15T12:00:00.000Z",
+      "passages": 51,
+      "words": 4640,
+      "textHash": "39064ded31fab457501e243a3128930e87ba1e87"
+    },
+    {
+      "id": "buzzcast-cfc22f8cae0d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19143524",
+      "title": "Podcast Repurposing Ideas That Aren’t Blogs Or Social Posts",
+      "publishedAt": "2026-05-08T12:00:00.000Z",
+      "passages": 154,
+      "words": 14002,
+      "textHash": "e85229202072a398aaee29a745dcda48dc23584c"
+    },
+    {
+      "id": "buzzcast-bea30b48b063",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19105768",
+      "title": "Put Your Video Podcast On Apple! ",
+      "publishedAt": "2026-05-01T14:00:00.000Z",
+      "passages": 56,
+      "words": 5245,
+      "textHash": "b50d72a78de7b260f42558865f5379b6f1b4ed18"
+    },
+    {
+      "id": "buzzcast-60018ff3101b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19068088",
+      "title": "How To Stand Out In A Crowded Podcast Niche",
+      "publishedAt": "2026-04-24T12:00:00.000Z",
+      "passages": 118,
+      "words": 10663,
+      "textHash": "db468da8b94996dcccf3f4731b8cfe3511a536de"
+    },
+    {
+      "id": "buzzcast-804156e47996",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-19033541",
+      "title": "Publish Podcast Episodes More Often With Less Stress",
+      "publishedAt": "2026-04-17T16:00:00.000Z",
+      "passages": 46,
+      "words": 4154,
+      "textHash": "564a33a40d283b4a9b69746d92f83b86fa909aa5"
+    },
+    {
+      "id": "buzzcast-8bc7d6a714c9",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18991616",
+      "title": "Where People Find New Podcasts ",
+      "publishedAt": "2026-04-10T12:00:00.000Z",
+      "passages": 145,
+      "words": 13149,
+      "textHash": "cfa7648019214bae024a984de44813d96e7b859a"
+    },
+    {
+      "id": "buzzcast-d8ff20ca15dd",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18959654",
+      "title": "Creative Ways To Use Voicemail In Your Podcast",
+      "publishedAt": "2026-04-03T12:00:00.000Z",
+      "passages": 24,
+      "words": 2151,
+      "textHash": "044d750f31d30ef34731f35853f4389b104b919d"
+    },
+    {
+      "id": "buzzcast-e37fa27bd617",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18913572",
+      "title": "Getting More Out Of Podcast Transcripts, Chapters, And Listener Interaction",
+      "publishedAt": "2026-03-27T12:00:00.000Z",
+      "passages": 110,
+      "words": 10126,
+      "textHash": "dac2de3187df4b5e3463c5809381c1e8abf0d6c3"
+    },
+    {
+      "id": "buzzcast-c0053aa2a40a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18881719",
+      "title": "How To Get Listeners To Actually Do What You Ask",
+      "publishedAt": "2026-03-20T20:00:00.000Z",
+      "passages": 50,
+      "words": 4539,
+      "textHash": "0ba824d22a6ba9bb4c76b3410c2abd26c99a971b"
+    },
+    {
+      "id": "buzzcast-3152a9b1405d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18838495",
+      "title": "Turn AI Into Your Personal Podcast Analyst! ",
+      "publishedAt": "2026-03-13T12:00:00.000Z",
+      "passages": 168,
+      "words": 15096,
+      "textHash": "09e753f33923daa5839a9fb8b1cfb4a1bf9ceee5"
+    },
+    {
+      "id": "buzzcast-997dade8cd30",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18803794",
+      "title": "6 Episode Title Tips For Podcast Growth",
+      "publishedAt": "2026-03-06T22:00:00.000Z",
+      "passages": 41,
+      "words": 3674,
+      "textHash": "832c82ff13a952d724d314f67c461faca081e4da"
+    },
+    {
+      "id": "buzzcast-06cd53e2fbe4",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18758033",
+      "title": "Content Editing for Podcasts: Dialogue Cleanup, Time Cuts, and Better Guest Answers",
+      "publishedAt": "2026-02-27T13:00:00.000Z",
+      "passages": 118,
+      "words": 10624,
+      "textHash": "7ecbe1c3c5106680ef4c76f85f28f37adb3ef88c"
+    },
+    {
+      "id": "buzzcast-1c9aecfea5dd",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18720249",
+      "title": "Apple’s New Video Announcement Explained",
+      "publishedAt": "2026-02-20T21:00:00.000Z",
+      "passages": 56,
+      "words": 5068,
+      "textHash": "3a3637ee74bb1db1f359808233ee3164f151cdc1"
+    },
+    {
+      "id": "buzzcast-23d50c2cde4c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18672879",
+      "title": "Podcast Meetups 101: How To Host, Grow And Fund Local Events With Badr Milligan",
+      "publishedAt": "2026-02-13T13:00:00.000Z",
+      "passages": 140,
+      "words": 13033,
+      "textHash": "6b9ad23d4f7b7c1dd259addd6bfac31078c06df3"
+    },
+    {
+      "id": "buzzcast-a45d562dbe80",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18635636",
+      "title": "When To Not Publish An Interview",
+      "publishedAt": "2026-02-06T14:00:00.000Z",
+      "passages": 32,
+      "words": 2824,
+      "textHash": "0eb69405199c77d322b2abad80455e2c02d2101a"
+    },
+    {
+      "id": "buzzcast-aa280d03cc9d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18593412",
+      "title": "8 Tips To Make Podcasting More Fun And Less Like A Chore",
+      "publishedAt": "2026-01-30T13:00:00.000Z",
+      "passages": 124,
+      "words": 11448,
+      "textHash": "351015f715eb30f8b41bfce2ac684a7e4a42b6ac"
+    },
+    {
+      "id": "buzzcast-67b6e30b6e4e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18560849",
+      "title": "Why Podfest Felt Different This Year",
+      "publishedAt": "2026-01-23T20:00:00.000Z",
+      "passages": 55,
+      "words": 4989,
+      "textHash": "8c60b148939453befcad6a9782278840bcf8b94a"
+    },
+    {
+      "id": "buzzcast-92856ed3a227",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18517443",
+      "title": "Setting Goals For Long-Term Podcasting Success",
+      "publishedAt": "2026-01-16T13:00:00.000Z",
+      "passages": 108,
+      "words": 9860,
+      "textHash": "1adc9cd9ddcb0c861dee5b87430853282400f08a"
+    },
+    {
+      "id": "buzzcast-2787881d0d37",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18480944",
+      "title": "Behind The 2025 Playbacks + Buzzsprout Ads Giveaway!",
+      "publishedAt": "2026-01-09T17:00:00.000Z",
+      "passages": 37,
+      "words": 3372,
+      "textHash": "5cc2e927c8025683eb1e19b33e51f071606ae474"
+    },
+    {
+      "id": "buzzcast-c11af533e56f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18441020",
+      "title": "How To Start A Podcast Today",
+      "publishedAt": "2026-01-02T13:00:00.000Z",
+      "passages": 141,
+      "words": 12728,
+      "textHash": "4612e3e6523b6a6fc3e4b4a2d2e2f82eb0b0a8a5"
+    },
+    {
+      "id": "buzzcast-91f9455e93aa",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18416321",
+      "title": "Why 2025 Was A Great Year For Podcast Listeners",
+      "publishedAt": "2025-12-26T17:00:00.000Z",
+      "passages": 34,
+      "words": 3002,
+      "textHash": "d7433989cc5a1874dbede49925b78cc431bebb79"
+    },
+    {
+      "id": "buzzcast-a1a97ac3ce3f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18382925",
+      "title": "We Listened To Your Podcasts And Gave Actionable Feedback",
+      "publishedAt": "2025-12-19T13:00:00.000Z",
+      "passages": 148,
+      "words": 13447,
+      "textHash": "88b7abd2321781404dec290260e33c3c99bff01d"
+    },
+    {
+      "id": "buzzcast-bebeb700aa46",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18345129",
+      "title": "Turn Listener Messages Into An Engagement Loop",
+      "publishedAt": "2025-12-12T18:00:00.000Z",
+      "passages": 34,
+      "words": 3064,
+      "textHash": "46871a5819cb222bc8676a5d310aaa28903d21e4"
+    },
+    {
+      "id": "buzzcast-1750b7d6f8ea",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18302021",
+      "title": "Streamline Your Podcasting Workflow From Start To Finish",
+      "publishedAt": "2025-12-05T13:00:00.000Z",
+      "passages": 140,
+      "words": 12884,
+      "textHash": "aa5f3163f743ecf7fdbf5d9917796f4c30504485"
+    },
+    {
+      "id": "buzzcast-10030ea3a25c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18267904",
+      "title": "How To Reduce Filler Words And Calm Your Nerves ",
+      "publishedAt": "2025-11-28T19:00:00.000Z",
+      "passages": 43,
+      "words": 3888,
+      "textHash": "28ddfaa16abbdeb89ed878563dfff43ca5ee0a1f"
+    },
+    {
+      "id": "buzzcast-eba999e43b25",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18227242",
+      "title": "How to Choose the Right Monetization Strategy For Your Podcast",
+      "publishedAt": "2025-11-21T13:00:00.000Z",
+      "passages": 120,
+      "words": 10843,
+      "textHash": "e59175f0e36aad674808f0004104a5ab318cdc31"
+    },
+    {
+      "id": "buzzcast-4b89e4ebab84",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18193381",
+      "title": "Apple’s Big Changes For Podcast Chapters And Links",
+      "publishedAt": "2025-11-14T23:00:00.000Z",
+      "passages": 72,
+      "words": 6492,
+      "textHash": "1582c69e503a06034b7e75ce0a33d263ef1a66ab"
+    },
+    {
+      "id": "buzzcast-c6bba071db43",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18145377",
+      "title": "How To Rank Higher And Get Discovered On Apple Podcasts",
+      "publishedAt": "2025-11-07T13:00:00.000Z",
+      "passages": 139,
+      "words": 12560,
+      "textHash": "0b2bc2e9fb68198c7b44e7b11a8edf086fbcd75e"
+    },
+    {
+      "id": "buzzcast-114b93b69bda",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18107757",
+      "title": "What Actually Makes A Great Podcast ",
+      "publishedAt": "2025-10-31T12:00:00.000Z",
+      "passages": 42,
+      "words": 3733,
+      "textHash": "11cf937a0501458a3abba8951c4a75629338cf64"
+    },
+    {
+      "id": "buzzcast-d8fd2124df30",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18030494",
+      "title": "Fact or Fiction: The Realities Behind Popular Podcast Advice",
+      "publishedAt": "2025-10-24T12:00:00.000Z",
+      "passages": 124,
+      "words": 11281,
+      "textHash": "0ebc575ab6bf7786977d4d8f44213ed69d6ffd25"
+    },
+    {
+      "id": "buzzcast-5c7f92844429",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-18030008",
+      "title": "The Currency Of Connection For Creators",
+      "publishedAt": "2025-10-17T18:00:00.000Z",
+      "passages": 33,
+      "words": 3025,
+      "textHash": "400c54bc22ae0ed5ef05c33cd432a95f98ac7e6d"
+    },
+    {
+      "id": "buzzcast-2cc87673b092",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17980052",
+      "title": "Smart Ways To Avoid Holiday Burnout And Stay Consistent",
+      "publishedAt": "2025-10-10T12:00:00.000Z",
+      "passages": 91,
+      "words": 8216,
+      "textHash": "be8e3d3aa51924ccf7afc73e70733e0888623c71"
+    },
+    {
+      "id": "buzzcast-1cd7a2427686",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17953010",
+      "title": "Creating Original Podcast Names For Discovery",
+      "publishedAt": "2025-10-03T20:00:00.000Z",
+      "passages": 34,
+      "words": 3067,
+      "textHash": "56a746aa2701d2cef7b4f064fedd5dcef5bd3341"
+    },
+    {
+      "id": "buzzcast-e2be1a2f239f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17907634",
+      "title": "Are These Common Podcasting Myths True?",
+      "publishedAt": "2025-09-26T12:00:00.000Z",
+      "passages": 147,
+      "words": 13241,
+      "textHash": "ec753eccd93aa5ad4141721f3330a9963eba4507"
+    },
+    {
+      "id": "buzzcast-eeb746197700",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17874131",
+      "title": "Indie Podcasters Shouldn't Worry About AI Podcasts",
+      "publishedAt": "2025-09-19T20:00:00.000Z",
+      "passages": 25,
+      "words": 2481,
+      "textHash": "1891137aed00fb95c1bf5000928a8fde7e4e191a"
+    },
+    {
+      "id": "buzzcast-a38fd50a427a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17830593",
+      "title": "Turning Casual Listeners Into Superfans",
+      "publishedAt": "2025-09-12T12:00:00.000Z",
+      "passages": 143,
+      "words": 13900,
+      "textHash": "b2091ddd46361887506bbc5ee63e7eca832f750e"
+    },
+    {
+      "id": "buzzcast-5d210b7a6e76",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17817834",
+      "title": "No Filter, All Heart: Remembering Todd Cochrane",
+      "publishedAt": "2025-09-09T16:00:00.000Z",
+      "passages": 17,
+      "words": 1556,
+      "textHash": "b559e4870c66113385836521afb9c8ea89f906cd"
+    },
+    {
+      "id": "buzzcast-3fca36e603ea",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17797213",
+      "title": "The Reality Of Monetization In The Streaming Era",
+      "publishedAt": "2025-09-05T21:00:00.000Z",
+      "passages": 32,
+      "words": 3068,
+      "textHash": "c541ab390acca418603c828247c6e5aaf90e59b0"
+    },
+    {
+      "id": "buzzcast-5427e8fcd858",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17749879",
+      "title": "Simple Habits That Save Hours In Podcast Editing ",
+      "publishedAt": "2025-08-29T12:00:00.000Z",
+      "passages": 146,
+      "words": 14108,
+      "textHash": "5ff0ba0db152463a7fe4201957132aaae16ea9ae"
+    },
+    {
+      "id": "buzzcast-d7167096f40c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17718386",
+      "title": "Podcasting Tips From Top Speakers At Podcast Movement",
+      "publishedAt": "2025-08-22T20:00:00.000Z",
+      "passages": 39,
+      "words": 3767,
+      "textHash": "0957fe96b985c3272bcf2f278bc50ff02d42b828"
+    },
+    {
+      "id": "buzzcast-95bd34ea3954",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17668040",
+      "title": "Never Run Out Of Episode Ideas: Tips From Podcasting Hall Of Famer, Dave Jackson",
+      "publishedAt": "2025-08-15T12:00:00.000Z",
+      "passages": 137,
+      "words": 12766,
+      "textHash": "5e212f577298759b32ea5041eb448149d181fad8"
+    },
+    {
+      "id": "buzzcast-3a7ca9d57761",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17638821",
+      "title": "Summer Camp for Podcasters: Podcast Movement Dallas 2025",
+      "publishedAt": "2025-08-08T21:00:00.000Z",
+      "passages": 21,
+      "words": 1914,
+      "textHash": "dbe9efb053e5c8ba9210a79f10c65e9bfe513518"
+    },
+    {
+      "id": "buzzcast-f81ad3cdfcde",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17596515",
+      "title": "Designing Podcast Cover Artwork That Gets Clicks ",
+      "publishedAt": "2025-08-01T12:00:00.000Z",
+      "passages": 132,
+      "words": 12763,
+      "textHash": "a19f72b92e82de4c1d62ced578099a93433f9d09"
+    },
+    {
+      "id": "buzzcast-37764c81241b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17565211",
+      "title": "Podcasting Is The New Late Night TV",
+      "publishedAt": "2025-07-25T22:00:00.000Z",
+      "passages": 28,
+      "words": 2566,
+      "textHash": "f7e3f401a0de84983a88a2e4258ea659a490e4f9"
+    },
+    {
+      "id": "buzzcast-dfa00c4dc49e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17523130",
+      "title": "The Best Podcast Gear Setup For Any Budget",
+      "publishedAt": "2025-07-18T12:00:00.000Z",
+      "passages": 123,
+      "words": 11705,
+      "textHash": "0cbf3ebdb767a916e8968e9f671868db541ff50c"
+    },
+    {
+      "id": "buzzcast-974e9dcfe6af",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17491767",
+      "title": "YouTube Pushes Back Against AI-Generated Content",
+      "publishedAt": "2025-07-11T21:00:00.000Z",
+      "passages": 19,
+      "words": 1831,
+      "textHash": "3fdd89119a25cd57de4a3a02e52123b26901baa0"
+    },
+    {
+      "id": "buzzcast-3a4eb7dc69f2",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17445501",
+      "title": "How to Find Great Podcast Guests: Expert Tips from PodMatch’s Alex Sanfilippo",
+      "publishedAt": "2025-07-04T12:00:00.000Z",
+      "passages": 190,
+      "words": 17937,
+      "textHash": "4c696dbb62e116f313b867347b3ef89ea404f22f"
+    },
+    {
+      "id": "buzzcast-7f204f81d79f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17411360",
+      "title": "20 Most Influential Podcasts According to Apple",
+      "publishedAt": "2025-06-27T16:00:00.000Z",
+      "passages": 64,
+      "words": 5870,
+      "textHash": "5d40f6cc21b5fd0e31d294e6f4e0a2af30a516b8"
+    },
+    {
+      "id": "buzzcast-56220084cdd0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17367631",
+      "title": "10 Podcasting Tips from 40 Years of Podcasting",
+      "publishedAt": "2025-06-20T12:00:00.000Z",
+      "passages": 185,
+      "words": 17233,
+      "textHash": "87d37dc34b7e7a19a279a2699ffde5de26647ca7"
+    },
+    {
+      "id": "buzzcast-7f8f73be5b5a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17308532",
+      "title": "Lessons From The Celebrity Podcast Graveyard",
+      "publishedAt": "2025-06-13T12:00:00.000Z",
+      "passages": 49,
+      "words": 4562,
+      "textHash": "c3603c8e22407235712cf7848f61de3eea5415d8"
+    },
+    {
+      "id": "buzzcast-51a887b8b1b0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17289145",
+      "title": "Discover Your Favorite Podcast's Favorite Podcasts",
+      "publishedAt": "2025-06-06T12:00:00.000Z",
+      "passages": 127,
+      "words": 12214,
+      "textHash": "a5f885da261e90a87dda44405e0af796c10ba68b"
+    },
+    {
+      "id": "buzzcast-1db62fc91e02",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17255472",
+      "title": "Why Is Remote Recording Software So Unreliable?",
+      "publishedAt": "2025-05-30T20:00:00.000Z",
+      "passages": 35,
+      "words": 3305,
+      "textHash": "afbba5aa90ebe50d5b5a9309865fad37830e5339"
+    },
+    {
+      "id": "buzzcast-8b4eb8adf358",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17211981",
+      "title": "6 New Ways To Earn Money With Buzzsprout Subscriptions",
+      "publishedAt": "2025-05-23T12:00:00.000Z",
+      "passages": 169,
+      "words": 15804,
+      "textHash": "2372a6bd5aa77a2fe27049155788cdccb994ff49"
+    },
+    {
+      "id": "buzzcast-9981fc0f6a02",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17171736",
+      "title": "\"You Might Also Like:\" A Look Into Feed Drops",
+      "publishedAt": "2025-05-16T12:00:00.000Z",
+      "passages": 41,
+      "words": 3868,
+      "textHash": "fbea02ba443cce1415b7b786e2290ff8cbbc48c7"
+    },
+    {
+      "id": "buzzcast-f1e20dbfcffe",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17125071",
+      "title": "How To Prepare Podcast Guests for Amazing Interviews",
+      "publishedAt": "2025-05-09T12:00:00.000Z",
+      "passages": 159,
+      "words": 15549,
+      "textHash": "dc99f4b2292ee4c38e25ded5a24488818710a704"
+    },
+    {
+      "id": "buzzcast-3c1b8cf83ed3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17088705",
+      "title": "Free Pro-Level Music For Your Podcast In 2025",
+      "publishedAt": "2025-05-02T20:00:00.000Z",
+      "passages": 29,
+      "words": 2635,
+      "textHash": "7cf0c69fea82cc73564d81dccd232e7bc5152a13"
+    },
+    {
+      "id": "buzzcast-4392e59e4978",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17039394",
+      "title": "Steven Bartlett Chose Creative Control Over $100M ",
+      "publishedAt": "2025-04-25T12:00:00.000Z",
+      "passages": 110,
+      "words": 10117,
+      "textHash": "4bbf673a0ddcf1160174caff3966645ea569a7e3"
+    },
+    {
+      "id": "buzzcast-8e5b0841fe8b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-17002895",
+      "title": "Pocket Casts Adds Podcast Funding Tag + Why Podcast Fandom Is Growing",
+      "publishedAt": "2025-04-18T19:00:00.000Z",
+      "passages": 29,
+      "words": 2800,
+      "textHash": "aee706335242632613f0fb7f890744df858daf9e"
+    },
+    {
+      "id": "buzzcast-a3be1f8d21d4",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16955736",
+      "title": "Big Takeaways From Podcast Movement Evolutions 2025",
+      "publishedAt": "2025-04-11T12:00:00.000Z",
+      "passages": 186,
+      "words": 17448,
+      "textHash": "2600bbdcc69f8696eceb5adfa78bc32e63051547"
+    },
+    {
+      "id": "buzzcast-899d37640bc6",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16918982",
+      "title": "Is Podcasting Having An Identity Crisis?",
+      "publishedAt": "2025-04-04T20:00:00.000Z",
+      "passages": 26,
+      "words": 2453,
+      "textHash": "fd31be3632273cc165759c44ee773d9cc2f0fa3c"
+    },
+    {
+      "id": "buzzcast-7da85a6e4165",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16872642",
+      "title": "Podcast Listening Has Crossed Into The Mainstream",
+      "publishedAt": "2025-03-28T12:00:00.000Z",
+      "passages": 133,
+      "words": 12294,
+      "textHash": "87d1ef0394a0f36c074feffaa7f39181f9dcf3fa"
+    },
+    {
+      "id": "buzzcast-cda2c5a568d1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16837080",
+      "title": "Podcast App Recommendations For Chapters, Transcripts, And More!",
+      "publishedAt": "2025-03-21T19:00:00.000Z",
+      "passages": 30,
+      "words": 2767,
+      "textHash": "af7d799376577673806620b954a6710e7285fff7"
+    },
+    {
+      "id": "buzzcast-61f03c1acf10",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16788461",
+      "title": "Understand Podcast Analytics Like A Pro!",
+      "publishedAt": "2025-03-14T12:00:00.000Z",
+      "passages": 143,
+      "words": 13375,
+      "textHash": "b02faf5199ab36fa7480f9d430348e3ddcb51194"
+    },
+    {
+      "id": "buzzcast-af53bd9df1cc",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16753779",
+      "title": "Are You Focusing On The Best Podcast Growth Strategies?",
+      "publishedAt": "2025-03-07T21:00:00.000Z",
+      "passages": 46,
+      "words": 4314,
+      "textHash": "aeda99df9455845167c36df6acc668ba7014067a"
+    },
+    {
+      "id": "buzzcast-ea92bcd28798",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16706599",
+      "title": "Top 5 Motivations To Keep Podcasting ",
+      "publishedAt": "2025-02-28T13:00:00.000Z",
+      "passages": 143,
+      "words": 13978,
+      "textHash": "42243daaf6f25ed9a800fcd957aba4578b9ac92b"
+    },
+    {
+      "id": "buzzcast-844ef1ad2f0d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16670781",
+      "title": "Apple Podcasts Streamlines Submissions!",
+      "publishedAt": "2025-02-21T20:00:00.000Z",
+      "passages": 19,
+      "words": 1731,
+      "textHash": "4cb0a3939458c0d3d677e7ecc40b503d45e42561"
+    },
+    {
+      "id": "buzzcast-0b737ad0ff44",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16619027",
+      "title": "Top Podcasters Aren't Bothering With Video—And Neither Should You",
+      "publishedAt": "2025-02-14T13:00:00.000Z",
+      "passages": 142,
+      "words": 13584,
+      "textHash": "0987ab18c14892b89619a890fb49b27bf853252a"
+    },
+    {
+      "id": "buzzcast-37db07410ee0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16583505",
+      "title": "The Most Annoying Podcast Stereotype And Why It's Wrong",
+      "publishedAt": "2025-02-07T22:00:00.000Z",
+      "passages": 32,
+      "words": 3229,
+      "textHash": "851934355f03fb794d85691ddda9ca9b36236d52"
+    },
+    {
+      "id": "buzzcast-cb851ef2d9b2",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16536178",
+      "title": "Why 2025 Is The Perfect Time To Start Your Podcast",
+      "publishedAt": "2025-01-31T13:00:00.000Z",
+      "passages": 137,
+      "words": 13254,
+      "textHash": "e1040d0b9620fa36eeffa1c56b8da2154519e3d8"
+    },
+    {
+      "id": "buzzcast-c42964cff092",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16498624",
+      "title": "Even Robots Hate Being Interrupted",
+      "publishedAt": "2025-01-24T22:00:00.000Z",
+      "passages": 25,
+      "words": 2372,
+      "textHash": "b237fdf79f413519ac8fe5740887743775679bf0"
+    },
+    {
+      "id": "buzzcast-304074a5751e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16445679",
+      "title": "What AI Should (And Shouldn’t) Do In Podcasting",
+      "publishedAt": "2025-01-17T13:00:00.000Z",
+      "passages": 139,
+      "words": 12874,
+      "textHash": "6b2e6625673ee307ea39990436223fe23baa5497"
+    },
+    {
+      "id": "buzzcast-6c236bbe6d7e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16411211",
+      "title": "What a Top Podcaster Actually Earns",
+      "publishedAt": "2025-01-10T13:00:00.000Z",
+      "passages": 40,
+      "words": 3707,
+      "textHash": "18478e3a8e5e3dad7c79dfe66bd6f70ed07368c6"
+    },
+    {
+      "id": "buzzcast-a9a9ffdab783",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16372610",
+      "title": "How Honey Is Stealing Money From Creators",
+      "publishedAt": "2025-01-03T13:00:00.000Z",
+      "passages": 94,
+      "words": 8761,
+      "textHash": "86b7bdf0060426fa60261b0899ad9a55d31fa3af"
+    },
+    {
+      "id": "buzzcast-625c1168fa13",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16345892",
+      "title": "New! Share Your Podcast Directly To Instagram Stories",
+      "publishedAt": "2024-12-27T20:00:00.000Z",
+      "passages": 29,
+      "words": 2691,
+      "textHash": "f1bff31f586a1ab009ba004215a65632a04d3163"
+    },
+    {
+      "id": "buzzcast-3764e7079d94",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16312257",
+      "title": "Buzzsprout's New Home Screen Widgets",
+      "publishedAt": "2024-12-20T13:00:00.000Z",
+      "passages": 138,
+      "words": 12862,
+      "textHash": "3d0cf85c924fd583357f62e21d4cd4ad86321609"
+    },
+    {
+      "id": "buzzcast-be74b13e9cc8",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16276298",
+      "title": "Insights from Buzzsprout's 2024 Backtracks",
+      "publishedAt": "2024-12-13T21:00:00.000Z",
+      "passages": 25,
+      "words": 2290,
+      "textHash": "b44694df3ccaea9aeea5b7a0c769a1d26a1ecdc5"
+    },
+    {
+      "id": "buzzcast-797f95c3a10d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16229495",
+      "title": "25+ Creative Podcast Marketing Ideas",
+      "publishedAt": "2024-12-06T13:00:00.000Z",
+      "passages": 167,
+      "words": 15564,
+      "textHash": "4a585c341e99f1dce61e5d88815bd18394dfb361"
+    },
+    {
+      "id": "buzzcast-d938d6254f25",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16149354",
+      "title": "Consistency and Quality vs. Marketing and Promotion: What Really Builds a Podcast Audience?",
+      "publishedAt": "2024-11-22T13:00:00.000Z",
+      "passages": 133,
+      "words": 12496,
+      "textHash": "96ce1139f13ab2ca481bde9379108df210ac6225"
+    },
+    {
+      "id": "buzzcast-e7e9f9504ebf",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16114966",
+      "title": "Samsung Podcasts To Shut Down: We Have A New App To Try!",
+      "publishedAt": "2024-11-15T20:00:00.000Z",
+      "passages": 17,
+      "words": 1670,
+      "textHash": "d27ce96c25f2282a6733690f7ed8c29841f0c601"
+    },
+    {
+      "id": "buzzcast-9353e341e1b6",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16067484",
+      "title": "The 5 Mistakes That Lose Podcast Listeners",
+      "publishedAt": "2024-11-08T13:00:00.000Z",
+      "passages": 116,
+      "words": 10865,
+      "textHash": "e834ba2e6b92cd19c8ae1c29fb681dd4ef634659"
+    },
+    {
+      "id": "buzzcast-f2df6b1b8913",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-16029069",
+      "title": "Say Hello To The New Buzzsprout Home Dashboard!",
+      "publishedAt": "2024-11-01T15:00:00.000Z",
+      "passages": 30,
+      "words": 2883,
+      "textHash": "14629d4c5d7a3ba5d00962154213575dd75a0bd0"
+    },
+    {
+      "id": "buzzcast-4f3f9042d409",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15957879",
+      "title": "Can Podcasts Influence Elections More Than Debates?",
+      "publishedAt": "2024-10-25T12:00:00.000Z",
+      "passages": 135,
+      "words": 12786,
+      "textHash": "4c4e1d4fd2bef188f12942e452a9e9077fc31794"
+    },
+    {
+      "id": "buzzcast-62749ed6fe39",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15945634",
+      "title": "Join the Buzzsprout Meetup in Music City!",
+      "publishedAt": "2024-10-18T12:00:00.000Z",
+      "passages": 20,
+      "words": 1751,
+      "textHash": "0f0dc8a5b87f6c45f2f9ff5c3367f7fdd3f48d27"
+    },
+    {
+      "id": "buzzcast-25657e771d1e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15905697",
+      "title": "Buzzsprout's New Custom Mid-Roll Placements",
+      "publishedAt": "2024-10-11T12:00:00.000Z",
+      "passages": 119,
+      "words": 11450,
+      "textHash": "a70c511704daeacfcd688d1f7adfe7d1249e11f1"
+    },
+    {
+      "id": "buzzcast-56f2c5319bb0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15870867",
+      "title": "Chartable Alternatives & Podcast Analytics: OP3, Podgagement, Podstatus, Podtrac + Linkfire Smartlinks",
+      "publishedAt": "2024-10-04T20:00:00.000Z",
+      "passages": 30,
+      "words": 2779,
+      "textHash": "fad1efffc69c4155f66d5ebe45c62d32f6f29fce"
+    },
+    {
+      "id": "buzzcast-cf487649b36f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15803762",
+      "title": "How To Use Google's NotebookLM For Podcast Research",
+      "publishedAt": "2024-09-27T12:00:00.000Z",
+      "passages": 152,
+      "words": 14683,
+      "textHash": "51093d40d72a383155a3585ad358c0b0be410dc0"
+    },
+    {
+      "id": "buzzcast-94bc4283e415",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15783390",
+      "title": "Podcast Listeners Prefer Deep Dives Over Short Form Content",
+      "publishedAt": "2024-09-20T15:00:00.000Z",
+      "passages": 19,
+      "words": 1849,
+      "textHash": "f11a8e47ef23435ffeaec0f727314248156a4597"
+    },
+    {
+      "id": "buzzcast-37b7c12a406d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15744560",
+      "title": "Introducing Buzzsprout's Redesigned Podcast Websites",
+      "publishedAt": "2024-09-13T12:00:00.000Z",
+      "passages": 137,
+      "words": 12729,
+      "textHash": "45ddd68f95650d8bae904844bc7c2da0a7c8233e"
+    },
+    {
+      "id": "buzzcast-e328bfe327d9",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15704235",
+      "title": "Lock Screen Widgets That Keep You Podcasting!",
+      "publishedAt": "2024-09-06T14:00:00.000Z",
+      "passages": 21,
+      "words": 1969,
+      "textHash": "e2b7a5c1c42dc1f77a3adc33305d41751ab8dd16"
+    },
+    {
+      "id": "buzzcast-3acd660bb668",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15665736",
+      "title": "Podcast Movement 2024: Video Podcasting, Ads, and AI ",
+      "publishedAt": "2024-08-30T12:00:00.000Z",
+      "passages": 180,
+      "words": 17026,
+      "textHash": "eda303c9a6f631e44703d85bb0a46d18c3ebe8c5"
+    },
+    {
+      "id": "buzzcast-1d6b38ffcd02",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15629393",
+      "title": "Apple Announces Apple Podcasts On The Web",
+      "publishedAt": "2024-08-23T15:00:00.000Z",
+      "passages": 14,
+      "words": 1190,
+      "textHash": "5370d90e3cecb60947e0fe85f2360dc1b125701f"
+    },
+    {
+      "id": "buzzcast-c333bcdc08f2",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15558139",
+      "title": "Podcast Discovery with AI Generated Topics",
+      "publishedAt": "2024-08-09T18:00:00.000Z",
+      "passages": 12,
+      "words": 972,
+      "textHash": "437188db39f2bd310604f6b79c653903f0dafdb7"
+    },
+    {
+      "id": "buzzcast-ca7e2034d1db",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15517494",
+      "title": "Leveraging Current Events as a Content Strategy",
+      "publishedAt": "2024-08-02T12:00:00.000Z",
+      "passages": 154,
+      "words": 14342,
+      "textHash": "f3032bf619608e6eda0724379e9fce4cc683a601"
+    },
+    {
+      "id": "buzzcast-b15b51274e5b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15477033",
+      "title": "Building a Big Podcast with Tom Webster's New Book!",
+      "publishedAt": "2024-07-26T12:00:00.000Z",
+      "passages": 12,
+      "words": 1116,
+      "textHash": "17cc40ceaae0225132176df47ae707ddd218e8cd"
+    },
+    {
+      "id": "buzzcast-b7794e913dda",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15438163",
+      "title": "Top Podcasting Gear of 2024",
+      "publishedAt": "2024-07-19T12:00:00.000Z",
+      "passages": 148,
+      "words": 13881,
+      "textHash": "a0de701ea692f092a3f2c39b5278eb84f74e68c1"
+    },
+    {
+      "id": "buzzcast-d7ea3cf1230f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15359353",
+      "title": "15 Years Of Buzzsprout: The Story Behind The Rebrand",
+      "publishedAt": "2024-07-05T12:00:00.000Z",
+      "passages": 137,
+      "words": 12732,
+      "textHash": "5755ec8b8d1e637002ef4e16a3f1e78f3d53c0ea"
+    },
+    {
+      "id": "buzzcast-fa6a956c2699",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15266210",
+      "title": "Introducing Buzzsprout Weekly: Your Podcast News, Now in Audio!",
+      "publishedAt": "2024-06-21T12:00:00.000Z",
+      "passages": 143,
+      "words": 13630,
+      "textHash": "e5fc029cad520e1c818ca8b63c8285aeb890f89c"
+    },
+    {
+      "id": "buzzcast-c2095983c4d8",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15207982",
+      "title": "Get Your Video Podcast On Spotify Without Changing Hosts",
+      "publishedAt": "2024-06-07T12:00:00.000Z",
+      "passages": 126,
+      "words": 11736,
+      "textHash": "b0012bc2f6772af115c47739c836ce635d6b5b38"
+    },
+    {
+      "id": "buzzcast-f14f1758d5ec",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15172375",
+      "title": "Guess who's back!",
+      "publishedAt": "2024-05-31T19:00:00.000Z",
+      "passages": 6,
+      "words": 557,
+      "textHash": "3b3e0bbefa31e2cc476898bd2804a71dba88e388"
+    },
+    {
+      "id": "buzzcast-dcef70d3eb88",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15127078",
+      "title": "How We Fixed A Major Drop In Downloads",
+      "publishedAt": "2024-05-24T12:00:00.000Z",
+      "passages": 108,
+      "words": 9949,
+      "textHash": "96251926ede2faf813f28790040f88f532c803d7"
+    },
+    {
+      "id": "buzzcast-99e3ad96213c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-15042373",
+      "title": "Buzzsprout Ads Improvements + Answering Tons Of Fan Mail!",
+      "publishedAt": "2024-05-10T12:00:00.000Z",
+      "passages": 121,
+      "words": 11112,
+      "textHash": "c4557c741881d856df43513de74e82c00368c343"
+    },
+    {
+      "id": "buzzcast-71011dfc883a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14958214",
+      "title": "You've Got Fan Mail! Announcing Buzzsprout's Text Inbox Feature",
+      "publishedAt": "2024-04-26T12:00:00.000Z",
+      "passages": 141,
+      "words": 13230,
+      "textHash": "f36cc2c113fcc64cd3abf2953fae93c63e0a2ca1"
+    },
+    {
+      "id": "buzzcast-26f4e7aff13f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14873531",
+      "title": "Top Stories From Podcast Movement Evolutions 2024",
+      "publishedAt": "2024-04-12T13:00:00.000Z",
+      "passages": 159,
+      "words": 14998,
+      "textHash": "e811b14b1f55e1a5e45c180e4e20ccf9fe742a20"
+    },
+    {
+      "id": "buzzcast-21b863e53b18",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14789726",
+      "title": "How A Ban On TikTok Could Affect Podcasters",
+      "publishedAt": "2024-03-29T13:00:00.000Z",
+      "passages": 159,
+      "words": 15091,
+      "textHash": "63634e4709cb6d5d96ec042267bf471d4c099172"
+    },
+    {
+      "id": "buzzcast-27020d9a110f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14692655",
+      "title": "Introducing Buzzsprout for iOS! ",
+      "publishedAt": "2024-03-15T12:00:00.000Z",
+      "passages": 154,
+      "words": 14699,
+      "textHash": "bb878a94f8c91d225d90e56f163d3b8a971b4f59"
+    },
+    {
+      "id": "buzzcast-88b63230c984",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14606279",
+      "title": "Acquired’s Unconventional Approach To Podcasting",
+      "publishedAt": "2024-03-01T06:00:00.000Z",
+      "passages": 117,
+      "words": 11010,
+      "textHash": "318e038b2039e9da7cba19b0ca00220ff8514422"
+    },
+    {
+      "id": "buzzcast-1e97de037149",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14513452",
+      "title": "Spotify's New Podcast Strategy",
+      "publishedAt": "2024-02-16T13:00:00.000Z",
+      "passages": 140,
+      "words": 12911,
+      "textHash": "e33389868fe42272186479f620f129a848fd83d6"
+    },
+    {
+      "id": "buzzcast-d19196097673",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14425339",
+      "title": "Everything You Need To Know About Transcripts On Apple Podcasts",
+      "publishedAt": "2024-02-02T13:00:00.000Z",
+      "passages": 155,
+      "words": 14396,
+      "textHash": "e4657cadd1ab56edaf0672d89fab25aec62864ee"
+    },
+    {
+      "id": "buzzcast-a89836fa2d86",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14336813",
+      "title": "Charting Success in Podcasting Without Obsessing Over Stats",
+      "publishedAt": "2024-01-19T13:00:00.000Z",
+      "passages": 138,
+      "words": 12643,
+      "textHash": "5e092884c2738a01d668bc543f302289a3654922"
+    },
+    {
+      "id": "buzzcast-b4ef2e9e60f9",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14250356",
+      "title": "There's Something Special About Podcasting",
+      "publishedAt": "2024-01-05T13:00:00.000Z",
+      "passages": 114,
+      "words": 10880,
+      "textHash": "811e9b45a80dd835504c9144d3a9a8f1f4ec949a"
+    },
+    {
+      "id": "buzzcast-89c0cc677b87",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14190232",
+      "title": "Podcast Growth Beyond Industry Trends",
+      "publishedAt": "2023-12-22T13:00:00.000Z",
+      "passages": 140,
+      "words": 13746,
+      "textHash": "41d994bdcb995097afbb32f92dfc63c4a40f9472"
+    },
+    {
+      "id": "buzzcast-42fce992f685",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14109857",
+      "title": "The Ethical Dilemma Of Automatic Ad-Skipping",
+      "publishedAt": "2023-12-08T13:00:00.000Z",
+      "passages": 133,
+      "words": 12480,
+      "textHash": "42e1a7f9d7ec949a7ae70e2162f15091af87246c"
+    },
+    {
+      "id": "buzzcast-e4d6bbf0d9f1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-14014924",
+      "title": "Buzzsprout's Support Shift Project + What Makes Our Support Remarkable!",
+      "publishedAt": "2023-11-24T13:00:00.000Z",
+      "passages": 106,
+      "words": 10310,
+      "textHash": "61536a8335ffdca1a78aec6e1f9aa3f8b4c24baa"
+    },
+    {
+      "id": "buzzcast-65ff4d7bfbc0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13944622",
+      "title": "Podroll: Buzzsprout's Newest Feature For Podcast Discovery!",
+      "publishedAt": "2023-11-10T14:00:00.000Z",
+      "passages": 153,
+      "words": 14806,
+      "textHash": "65c058e1d70da6aaeac55e7049badd5f6e464f6c"
+    },
+    {
+      "id": "buzzcast-c9d5f6dcf8e1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13853804",
+      "title": "Everything We Know About Podcasts On YouTube",
+      "publishedAt": "2023-10-27T13:00:00.000Z",
+      "passages": 114,
+      "words": 14506,
+      "textHash": "78361e97b3b752eae1c9ce649c5b891c4ed20450"
+    },
+    {
+      "id": "buzzcast-c841dfcaa67f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13768352",
+      "title": "Podcast Burnout: How To Hit Pause Without Losing Your Audience",
+      "publishedAt": "2023-10-13T12:00:00.000Z",
+      "passages": 118,
+      "words": 10917,
+      "textHash": "9a3173886c4a94cb0c8d313826f90ac2995d81a2"
+    },
+    {
+      "id": "buzzcast-312b0d84b66b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13683159",
+      "title": "Buzzsprout Meetup: Our Epic Adventure Recap And This Month's Top Podcast Stories!",
+      "publishedAt": "2023-09-29T12:00:00.000Z",
+      "passages": 172,
+      "words": 16134,
+      "textHash": "db0545b51f7422308016c9787bdf9fb1bb7edc70"
+    },
+    {
+      "id": "buzzcast-259aec13f5fc",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13573172",
+      "title": "Buzzcast Mailbag: Strategies for Podcast Guests, Cover Art, Subscriptions, and More!",
+      "publishedAt": "2023-09-15T12:00:00.000Z",
+      "passages": 72,
+      "words": 6955,
+      "textHash": "6046a8a73ba87c5440b8cbbed17071b0ce01dc4f"
+    },
+    {
+      "id": "buzzcast-9da24f14e156",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13507340",
+      "title": "The Biggest Stories From Podcast Movement 2023",
+      "publishedAt": "2023-09-01T11:00:00.000Z",
+      "passages": 142,
+      "words": 13317,
+      "textHash": "71773ccc4c517c7d90b68019eb1086d922e370a7"
+    },
+    {
+      "id": "buzzcast-f684f0fcce84",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13426190",
+      "title": "Discover Your Podcasting Strengths And Weaknesses",
+      "publishedAt": "2023-08-18T04:00:00.000Z",
+      "passages": 149,
+      "words": 13735,
+      "textHash": "d9b41d94edeaab7fd8c8203235c19475434a8cc5"
+    },
+    {
+      "id": "buzzcast-bc6ec7c455e3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13345973",
+      "title": "Why Fake Podcasts Are Taking Over Social Media with Tom Rossi",
+      "publishedAt": "2023-08-04T04:00:00.000Z",
+      "passages": 151,
+      "words": 14072,
+      "textHash": "b8452cde7a513ccd0a407e0be90595f2c8ab7237"
+    },
+    {
+      "id": "buzzcast-e12e50357500",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13260373",
+      "title": "Should You Promote Your Podcast On Meta's Threads?",
+      "publishedAt": "2023-07-21T04:00:00.000Z",
+      "passages": 122,
+      "words": 11481,
+      "textHash": "66f9fe5b869d8be61e826fee3bc91b317b547aff"
+    },
+    {
+      "id": "buzzcast-0596e02ffb09",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13175781",
+      "title": "The Secret To Long-Term Podcasting: What Sets Successful Podcasters Apart",
+      "publishedAt": "2023-07-07T04:00:00.000Z",
+      "passages": 140,
+      "words": 13231,
+      "textHash": "98cd5993feda2a40273c1a192d86cd15a5cf55fe"
+    },
+    {
+      "id": "buzzcast-3d5782437d4a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13091850",
+      "title": "Could AI Turn Your Podcast Into A Best-Selling Book?",
+      "publishedAt": "2023-06-23T04:00:00.000Z",
+      "passages": 135,
+      "words": 12724,
+      "textHash": "12ce329d9b32136b4e8d2e6fe625ec9766931df0"
+    },
+    {
+      "id": "buzzcast-31b9d5fec6bc",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-13005487",
+      "title": "Apple Podcasts Puts Episode Artwork in the Spotlight!",
+      "publishedAt": "2023-06-09T04:00:00.000Z",
+      "passages": 138,
+      "words": 13245,
+      "textHash": "6610fe2c7cb490f26a23a529b95ff598f7354e12"
+    },
+    {
+      "id": "buzzcast-b8b82c315f9c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12922655",
+      "title": "Elevate Your Podcast Game with Cohost AI ",
+      "publishedAt": "2023-05-26T04:00:00.000Z",
+      "passages": 133,
+      "words": 12764,
+      "textHash": "b07e1d40139795e087474eab3975f6ba947dd2a1"
+    },
+    {
+      "id": "buzzcast-063152d7caab",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12832993",
+      "title": "Apple Drops Episode Numbers: Why You Still Shouldn't Add Them To Your Title",
+      "publishedAt": "2023-05-12T04:00:00.000Z",
+      "passages": 126,
+      "words": 14323,
+      "textHash": "51da809770be6f2c8a701bb2b7bac51446dd86d3"
+    },
+    {
+      "id": "buzzcast-402fd20f8680",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12738318",
+      "title": "RØDE Reveals Epic New Podcast Gear! ",
+      "publishedAt": "2023-04-28T04:00:00.000Z",
+      "passages": 85,
+      "words": 9869,
+      "textHash": "6395ba95119698a0542d08c82e7083cdc94f385f"
+    },
+    {
+      "id": "buzzcast-abbb1b6c9a51",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12646744",
+      "title": "Buzzcast 100: Trivia, Tech, and Podcaster Dating Tips!",
+      "publishedAt": "2023-04-14T04:00:00.000Z",
+      "passages": 118,
+      "words": 14043,
+      "textHash": "b81474e6ccd19133e1f4dea38b578f734e08457a"
+    },
+    {
+      "id": "buzzcast-9a871350f861",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12552083",
+      "title": "Shaping the Future of Podcasting: Standards and Innovation",
+      "publishedAt": "2023-03-31T04:00:00.000Z",
+      "passages": 92,
+      "words": 13350,
+      "textHash": "971a62dfecde4a37bce6a301d7c2ac75c9ee785b"
+    },
+    {
+      "id": "buzzcast-e21221843ebc",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12457889",
+      "title": "Spotify's Latest Changes: What You Need To Know with Krystal Proffitt",
+      "publishedAt": "2023-03-17T04:00:00.000Z",
+      "passages": 111,
+      "words": 13969,
+      "textHash": "5a8da2c713eda13b8d59f767e5baec4925e02838"
+    },
+    {
+      "id": "buzzcast-f5833bd454d1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12364929",
+      "title": "Podcasts Finally Added To YouTube Music!",
+      "publishedAt": "2023-03-03T05:00:00.000Z",
+      "passages": 89,
+      "words": 10905,
+      "textHash": "3831234b0b73585ddd7e91b1b24d42740539ae4e"
+    },
+    {
+      "id": "buzzcast-1011e9d2e90b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12269287",
+      "title": "The Next Generation Of Podcast Editors",
+      "publishedAt": "2023-02-17T05:00:00.000Z",
+      "passages": 101,
+      "words": 11595,
+      "textHash": "bb7f93fc30c308216c6ff174f5d05cb3b2f3008c"
+    },
+    {
+      "id": "buzzcast-5fb7c3e064e5",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12172850",
+      "title": "The Best Buzzsprout Feature That You Probably Overlooked",
+      "publishedAt": "2023-02-03T05:00:00.000Z",
+      "passages": 94,
+      "words": 11855,
+      "textHash": "498048914634189751c7b446a961aded4d95bdab"
+    },
+    {
+      "id": "buzzcast-5ffd67e6e590",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-12081794",
+      "title": "Earn Passive Income With Buzzsprout Subscriptions! with Cameron Moll",
+      "publishedAt": "2023-01-20T05:00:00.000Z",
+      "passages": 114,
+      "words": 14515,
+      "textHash": "7cc6c069a806a59e77347735b819e60102324836"
+    },
+    {
+      "id": "buzzcast-bb1a5c8e4fea",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11989348",
+      "title": "Podcasting Trends That Should Stay In 2022",
+      "publishedAt": "2023-01-06T05:00:00.000Z",
+      "passages": 116,
+      "words": 13477,
+      "textHash": "be103885667e81d70354d011caad50d68c9fd0d4"
+    },
+    {
+      "id": "buzzcast-3c2c10751e44",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11921418",
+      "title": "2023 Podcast Predictions",
+      "publishedAt": "2022-12-23T05:00:00.000Z",
+      "passages": 115,
+      "words": 13778,
+      "textHash": "0d6c47061d5b82ab276010897626f7665c4aca8a"
+    },
+    {
+      "id": "buzzcast-061e9e09344d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11840377",
+      "title": "Why Our Last Episode Got 42.5% More Downloads",
+      "publishedAt": "2022-12-09T05:00:00.000Z",
+      "passages": 121,
+      "words": 14763,
+      "textHash": "7b3008eab8c55ae758c998c8d0d6ec868daf860f"
+    },
+    {
+      "id": "buzzcast-3f74874bc61b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11757910",
+      "title": "Apple's Hidden Project To Help Podcasts Get Discovered",
+      "publishedAt": "2022-11-25T05:00:00.000Z",
+      "passages": 124,
+      "words": 15254,
+      "textHash": "54bac8c6cadbe93858363ddce42ed9930387975d"
+    },
+    {
+      "id": "buzzcast-d98d4d6e9a16",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11673452",
+      "title": "How Amazon Music Is Shaking Up The Competition",
+      "publishedAt": "2022-11-11T05:00:00.000Z",
+      "passages": 137,
+      "words": 12116,
+      "textHash": "188035a158625a0861ae180ed27a98c06ed26024"
+    },
+    {
+      "id": "buzzcast-b8b08bf7334e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11581742",
+      "title": "Podcasting Horror Stories",
+      "publishedAt": "2022-10-28T04:00:00.000Z",
+      "passages": 82,
+      "words": 10076,
+      "textHash": "455d752eba703427aa007a60ea944fef20bea743"
+    },
+    {
+      "id": "buzzcast-78b686520d2a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11497338",
+      "title": "The Importance of Owning Your Show: A Spotify Exclusive Cautionary Tale",
+      "publishedAt": "2022-10-14T04:00:00.000Z",
+      "passages": 92,
+      "words": 11333,
+      "textHash": "ba6abdbdcb8ae2b58a00c83d395b76c2f3b65be5"
+    },
+    {
+      "id": "buzzcast-cc6505f241aa",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11409852",
+      "title": "Get Millions of Downloads by Gaming the System",
+      "publishedAt": "2022-09-30T04:00:00.000Z",
+      "passages": 104,
+      "words": 13462,
+      "textHash": "49c9823ad0dce8252b3157e0b43436b91accbc26"
+    },
+    {
+      "id": "buzzcast-51b244dbad1f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11327836",
+      "title": "Buzzsprout Turns 13 + New Apple Podcasts Updates + Spotify Snuffs Out App Developers + Podcasts Now On Vinyl!",
+      "publishedAt": "2022-09-16T04:00:00.000Z",
+      "passages": 106,
+      "words": 12330,
+      "textHash": "ef19969210a123e5d788860eab3bd11289c995c6"
+    },
+    {
+      "id": "buzzcast-5ad0a792e7f0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11246872",
+      "title": "Podcast Announcements from YouTube and Twitter!",
+      "publishedAt": "2022-09-02T04:00:00.000Z",
+      "passages": 116,
+      "words": 13309,
+      "textHash": "d61d1483f6cb8a00b4ed1eba9a6cf203214f6b71"
+    },
+    {
+      "id": "buzzcast-bcb6424a5774",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11058968",
+      "title": "See New Metrics On Amazon Music",
+      "publishedAt": "2022-08-05T04:00:00.000Z",
+      "passages": 99,
+      "words": 11321,
+      "textHash": "8d51308cfd4a393639c457a089c28b296003bdb5"
+    },
+    {
+      "id": "buzzcast-acea52383157",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-11008423",
+      "title": "Stranger Than Podcaster Fanfiction",
+      "publishedAt": "2022-07-22T04:00:00.000Z",
+      "passages": 86,
+      "words": 10875,
+      "textHash": "8f2509c983ff6f9425fd42416d56c60ac1abb1d1"
+    },
+    {
+      "id": "buzzcast-8f79d36615ba",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10924699",
+      "title": "Get Featured In Spotify With Matt Rideout & Tom Rossi",
+      "publishedAt": "2022-07-08T04:00:00.000Z",
+      "passages": 105,
+      "words": 11746,
+      "textHash": "741fd5f449e35a4f18bbe5093ad11170134197ef"
+    },
+    {
+      "id": "buzzcast-f7881c1df0f0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10846745",
+      "title": "Improve Your Podcast's SEO For Apple Podcasts",
+      "publishedAt": "2022-06-24T04:00:00.000Z",
+      "passages": 116,
+      "words": 13836,
+      "textHash": "9d18ceba69adf6cc1cb2086fb5d56f4a7a3a5fc7"
+    },
+    {
+      "id": "buzzcast-a7d165867a93",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10768701",
+      "title": "Podcasting Made Easy With The Focusrite Vocaster",
+      "publishedAt": "2022-06-10T03:00:00.000Z",
+      "passages": 99,
+      "words": 12573,
+      "textHash": "c4e3e3b6be488d5db38c3288adb92b3dade33ae8"
+    },
+    {
+      "id": "buzzcast-ecad140057a1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10688950",
+      "title": "A Look At The New RØDECaster Pro II with Jonathan Swenson",
+      "publishedAt": "2022-05-26T22:00:00.000Z",
+      "passages": 69,
+      "words": 8012,
+      "textHash": "8a09546721dc74664cfe377ba0f034efda9fa383"
+    },
+    {
+      "id": "buzzcast-b5fdff6c62cd",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10661774",
+      "title": "Buzzsprout Ads Have Arrived!",
+      "publishedAt": "2022-05-23T04:00:00.000Z",
+      "passages": 48,
+      "words": 6439,
+      "textHash": "4f66f600e45b417676e2e384757dd4afdbfa6b2c"
+    },
+    {
+      "id": "buzzcast-15efe04d6c97",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10610364",
+      "title": "Podcast Industry Insights with Tom Webster",
+      "publishedAt": "2022-05-13T04:00:00.000Z",
+      "passages": 88,
+      "words": 12123,
+      "textHash": "9664b3ce3c6395ba95649918d486128b4060471b"
+    },
+    {
+      "id": "buzzcast-89691f897897",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10524470",
+      "title": "What's New For Apple Podcasts Subscriptions",
+      "publishedAt": "2022-04-29T04:00:00.000Z",
+      "passages": 98,
+      "words": 12041,
+      "textHash": "b9646cc5a55c92798f883e048472e4ca00c00712"
+    },
+    {
+      "id": "buzzcast-b68feb9e70a7",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10436294",
+      "title": "Alban's Conspiracy Episode with Arielle Nissenblatt",
+      "publishedAt": "2022-04-15T04:00:00.000Z",
+      "passages": 93,
+      "words": 10767,
+      "textHash": "87ae20351eb16b2032defa30a1c5478005b7f5dc"
+    },
+    {
+      "id": "buzzcast-27ad2c8a6aed",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10357662",
+      "title": "Every Big Update from Podcast Movement Evolutions with Sam Sethi",
+      "publishedAt": "2022-04-01T04:00:00.000Z",
+      "passages": 109,
+      "words": 14418,
+      "textHash": "5dc6ed8bec6afbbd8f053df9369d92eb3dfaaaf6"
+    },
+    {
+      "id": "buzzcast-a2c5df1450cd",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10271208",
+      "title": "YouTube Starts Paying for Podcast Content + The Ethics of Spamming Podcasters",
+      "publishedAt": "2022-03-18T04:00:00.000Z",
+      "passages": 86,
+      "words": 10675,
+      "textHash": "162fb722f185235c62b2d0857a48f6a56ece881d"
+    },
+    {
+      "id": "buzzcast-9e51ff8b8756",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10185434",
+      "title": "Twitter Podcasts Leaks + How to Start a Podcast in 2022",
+      "publishedAt": "2022-03-04T05:00:00.000Z",
+      "passages": 80,
+      "words": 9834,
+      "textHash": "2643daea261f577670c862564ae13e267ff7d007"
+    },
+    {
+      "id": "buzzcast-b57863921245",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10097369",
+      "title": "Apple Clarifies the New and Noteworthy Section + How to Earn Cryptocurrency From Your Listeners (and maybe a little Spotify news)",
+      "publishedAt": "2022-02-18T05:00:00.000Z",
+      "passages": 81,
+      "words": 11173,
+      "textHash": "70f3b2244521f03e40c3cf3240f14c54e6abd6d0"
+    },
+    {
+      "id": "buzzcast-e6dc7a4c4b4a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-10001014",
+      "title": "Joe Rogan, Misinformation, and Spotify",
+      "publishedAt": "2022-02-04T05:00:00.000Z",
+      "passages": 77,
+      "words": 9389,
+      "textHash": "a0adfe58f70ecd26cbae4324be64e01b84cb787f"
+    },
+    {
+      "id": "buzzcast-24bc7ecae8fe",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9915943",
+      "title": "Monetization for the Rest of Us + Designing Our Dream Podcast Microphone",
+      "publishedAt": "2022-01-21T05:00:00.000Z",
+      "passages": 89,
+      "words": 10707,
+      "textHash": "0193373ea2265f1186034033a1a51df3f15770c7"
+    },
+    {
+      "id": "buzzcast-12d7ab8f8ce3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9837724",
+      "title": "Spotify Adds Ratings + 2022 Podcast Predictions",
+      "publishedAt": "2022-01-07T05:00:00.000Z",
+      "passages": 92,
+      "words": 11619,
+      "textHash": "bcc4460386aeea6bd0e1c00aed2b8fd9aa648af3"
+    },
+    {
+      "id": "buzzcast-760b4f449e30",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9725449",
+      "title": "Are Podcast Ads Changing Forever? + How to Make Your Own Podcast Directory",
+      "publishedAt": "2021-12-17T05:00:00.000Z",
+      "passages": 81,
+      "words": 9952,
+      "textHash": "55c05a8688f9fe3386f33dbf5cc9bb4254cf36e8"
+    },
+    {
+      "id": "buzzcast-555a70de2925",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9652053",
+      "title": "Is YouTube Podcasts Imminent?",
+      "publishedAt": "2021-12-03T05:00:00.000Z",
+      "passages": 70,
+      "words": 9264,
+      "textHash": "3cd3dc8e9b489fdf28d0230fc512c481f7b7be95"
+    },
+    {
+      "id": "buzzcast-6ec1d9766d5c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9572117",
+      "title": "Launch Your Podcasting Career with Twila Dang",
+      "publishedAt": "2021-11-26T05:00:00.000Z",
+      "passages": 99,
+      "words": 14339,
+      "textHash": "49c6f44d71e3f9ae6c288bae744ee64f5584a746"
+    },
+    {
+      "id": "buzzcast-bddc7d5b8808",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9572526",
+      "title": "80 Pro Podcasting Tips + When To Monetize Your Podcast",
+      "publishedAt": "2021-11-19T05:00:00.000Z",
+      "passages": 60,
+      "words": 7554,
+      "textHash": "8028f9ace9337039ab83c440b3651f2c2c392422"
+    },
+    {
+      "id": "buzzcast-49b3f9998fca",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9489980",
+      "title": "Spotify Launches Video Podcasts + Facebook Podcasts Stats and Submission Process",
+      "publishedAt": "2021-11-05T04:00:00.000Z",
+      "passages": 85,
+      "words": 11296,
+      "textHash": "0ff4bf9bc8142123be2df4fd00ee69284c1ff565"
+    },
+    {
+      "id": "buzzcast-f362169ccbf0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9408973",
+      "title": "Why Apple Podcasts Automatically Downloads Your Episodes",
+      "publishedAt": "2021-10-22T04:00:00.000Z",
+      "passages": 70,
+      "words": 8340,
+      "textHash": "d530ae7f34bf15718c76c405b313869bb079b341"
+    },
+    {
+      "id": "buzzcast-a1b143c93e43",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9328664",
+      "title": "Facebook Podcasts Update + Listener Q&A",
+      "publishedAt": "2021-10-08T04:00:00.000Z",
+      "passages": 74,
+      "words": 8608,
+      "textHash": "5cca7cb581c006b97b8344d4fe81a1bde42658d6"
+    },
+    {
+      "id": "buzzcast-18912c6fdfbd",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9092843",
+      "title": "Podcasting 2.0 with Dave Jones + Video Buzzcast Update",
+      "publishedAt": "2021-08-27T04:00:00.000Z",
+      "passages": 84,
+      "words": 11033,
+      "textHash": "f1021a14c7fcd658cc82ac29e19d664d82ec635b"
+    },
+    {
+      "id": "buzzcast-6b5178e5011d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9055055",
+      "title": "Branded Podcasts and Getting Featured in Apple with Fatima Zaidi",
+      "publishedAt": "2021-08-20T04:00:00.000Z",
+      "passages": 89,
+      "words": 11054,
+      "textHash": "f0d4c07e3e5bbce67126b82ac7bc6683dd5ebf1f"
+    },
+    {
+      "id": "buzzcast-553bd2251140",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-9020217",
+      "title": "Podcast Movement 2021 Recap + Apple's Woes Continue",
+      "publishedAt": "2021-08-13T04:00:00.000Z",
+      "passages": 74,
+      "words": 9609,
+      "textHash": "ce85f682555f2fb14d640ea6b6557c3bd171ddd9"
+    },
+    {
+      "id": "buzzcast-049e4c56961b",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8944744",
+      "title": "Spotify Launches Open Access Monetization + Dynamic Content 2.0",
+      "publishedAt": "2021-07-30T04:00:00.000Z",
+      "passages": 71,
+      "words": 10420,
+      "textHash": "12d49c56fdebad214641c9dbfce954b99f03cc83"
+    },
+    {
+      "id": "buzzcast-ce866784a4d5",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8864777",
+      "title": "Is Audacity spying on you?? + The truth about Podcast SEO",
+      "publishedAt": "2021-07-16T04:00:00.000Z",
+      "passages": 70,
+      "words": 8901,
+      "textHash": "18c5c2561ef9e913abbaa3c8a1773526e944961c"
+    },
+    {
+      "id": "buzzcast-5731a48213df",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8833106",
+      "title": "Lessons From 17 Years of Podcasting with Evo Terra",
+      "publishedAt": "2021-07-09T04:00:00.000Z",
+      "passages": 95,
+      "words": 13393,
+      "textHash": "f5f17f63eacd3fc5a63d5937a3adc0e1ae40b01d"
+    },
+    {
+      "id": "buzzcast-531b6417fe9a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8801759",
+      "title": "Will Facebook be good for podcasting? + Amazon buys Art19",
+      "publishedAt": "2021-07-02T14:00:00.000Z",
+      "passages": 76,
+      "words": 10041,
+      "textHash": "f4cca7244598573558508b02b5cc9b84a3d32c56"
+    },
+    {
+      "id": "buzzcast-c15d43aa3ed8",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8758483",
+      "title": "Creating Change Through Podcasting with Espree Devora",
+      "publishedAt": "2021-06-25T04:00:00.000Z",
+      "passages": 61,
+      "words": 7798,
+      "textHash": "b887f02e9301d8181a0daa2f48cf3d448dbe2724"
+    },
+    {
+      "id": "buzzcast-d5779160e9b5",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8724807",
+      "title": "Create Premium Content in Apple Podcasts + Growing a Niche Audience",
+      "publishedAt": "2021-06-18T14:00:00.000Z",
+      "passages": 66,
+      "words": 8322,
+      "textHash": "f75f7b969b99f77a69d819be43658cf14409e324"
+    },
+    {
+      "id": "buzzcast-880fc63f917e",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8644862",
+      "title": "It's a Buzzcast Takeover!",
+      "publishedAt": "2021-06-04T15:00:00.000Z",
+      "passages": 72,
+      "words": 7818,
+      "textHash": "4f12669d2593903310cd8de9931a4910e8a8632a"
+    },
+    {
+      "id": "buzzcast-ed5e5ff3b034",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8556514",
+      "title": "Is Clubhouse Dead? + Apple Podcasts Update",
+      "publishedAt": "2021-05-21T04:00:00.000Z",
+      "passages": 73,
+      "words": 9150,
+      "textHash": "ba111e6439e32190b4476a34ed0b2086cd7c759e"
+    },
+    {
+      "id": "buzzcast-0e9531585b85",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8493789",
+      "title": "How I Built This: Buzzsprout",
+      "publishedAt": "2021-05-10T18:00:00.000Z",
+      "passages": 59,
+      "words": 8448,
+      "textHash": "602410fd74201515c62503c99ebeedc888975ea4"
+    },
+    {
+      "id": "buzzcast-dc4c0959ce6a",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8347124",
+      "title": "How to become a Full-Time Podcaster with Courtney Fretwell",
+      "publishedAt": "2021-04-16T16:00:00.000Z",
+      "passages": 61,
+      "words": 6841,
+      "textHash": "dcc823fa1d3adc4f23a981bb765d1d94a22d0ecd"
+    },
+    {
+      "id": "buzzcast-485a0f8a8b49",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8289235",
+      "title": "Spotify just passed Apple Podcasts (and why it matters)",
+      "publishedAt": "2021-04-09T04:00:00.000Z",
+      "passages": 56,
+      "words": 7020,
+      "textHash": "489b77494146564b161f332e1f5ee584ab05c89a"
+    },
+    {
+      "id": "buzzcast-896fef42ee3c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8239677",
+      "title": "How to Succeed in Podcasting with Pat Flynn",
+      "publishedAt": "2021-04-02T04:00:00.000Z",
+      "passages": 83,
+      "words": 12959,
+      "textHash": "f5eed6f5b68fd0260950e78640cd8fa8fd6c0b5f"
+    },
+    {
+      "id": "buzzcast-6b1312c50fbc",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8212589",
+      "title": "Big changes coming to Apple Podcasts and Spotify?",
+      "publishedAt": "2021-03-26T04:00:00.000Z",
+      "passages": 72,
+      "words": 10177,
+      "textHash": "80eef10de75ac06033083cca773581f43d7b6a36"
+    },
+    {
+      "id": "buzzcast-c8ef9a5a3413",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8172412",
+      "title": "How to Get Sponsors with Agnes Kozera",
+      "publishedAt": "2021-03-19T16:00:00.000Z",
+      "passages": 50,
+      "words": 6727,
+      "textHash": "91de802dbcab7d299489873accc35a0b726564a7"
+    },
+    {
+      "id": "buzzcast-a7611a04b7f4",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8115607",
+      "title": "Dynamic Descriptions + Making an NPR Podcast in Just 3 Days",
+      "publishedAt": "2021-03-12T05:00:00.000Z",
+      "passages": 81,
+      "words": 10589,
+      "textHash": "bf75583ca2ed4f64a6907404de7ce2a200371f16"
+    },
+    {
+      "id": "buzzcast-600fc5852da3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-8031318",
+      "title": "The Day Podcasts Stopped",
+      "publishedAt": "2021-02-26T05:00:00.000Z",
+      "passages": 48,
+      "words": 5922,
+      "textHash": "c850ca9eda518db5112dc07632e1fa3f6aa3078a"
+    },
+    {
+      "id": "buzzcast-6913bf9cdd0f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-7786225",
+      "title": "Learn How to Start a Podcast in 12 Minutes!",
+      "publishedAt": "2021-02-12T05:00:00.000Z",
+      "passages": 70,
+      "words": 9558,
+      "textHash": "d17e17e1a647b0955f703894402ceb17854fe818"
+    },
+    {
+      "id": "buzzcast-d473dd18f3a1",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-7516294",
+      "title": "How to Grow a Podcast to 6 Million Downloads + An Update from Lake Stevens, Washington",
+      "publishedAt": "2021-01-29T05:00:00.000Z",
+      "passages": 93,
+      "words": 11898,
+      "textHash": "95db5005867f80193c9dbd9ed48065a1822147c7"
+    },
+    {
+      "id": "buzzcast-7180341b2954",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-7298320",
+      "title": "How serious should podcasters be about Clubhouse? + December Stats (feat. Krystal Proffitt)",
+      "publishedAt": "2021-01-15T05:00:00.000Z",
+      "passages": 78,
+      "words": 10725,
+      "textHash": "67bfa5e3897fa5d6787e5dc6c95ac02a8abcc35d"
+    },
+    {
+      "id": "buzzcast-6b88fea5a4d5",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-7083316",
+      "title": "Dynamic Content is Here + Everything Buzzsprout Did in 2020",
+      "publishedAt": "2021-01-01T05:00:00.000Z",
+      "passages": 74,
+      "words": 9424,
+      "textHash": "d1cb5c00440a5033cb5deeef5849b59db58754e5"
+    },
+    {
+      "id": "buzzcast-1634dc6d57b3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-6972665",
+      "title": "Proven Growth Tactics with Jordan Harbinger",
+      "publishedAt": "2020-12-25T17:00:00.000Z",
+      "passages": 92,
+      "words": 11638,
+      "textHash": "75f14ddf72197ac596dad48d98482d5bc38be4b6"
+    },
+    {
+      "id": "buzzcast-8f26fed2fec9",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-6899009",
+      "title": "The Top 3 Stories in Podcasting This Year",
+      "publishedAt": "2020-12-18T05:00:00.000Z",
+      "passages": 46,
+      "words": 6600,
+      "textHash": "046b9c9556327bb8bee1395f860b7f8c570553cd"
+    },
+    {
+      "id": "buzzcast-761d0156f16f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-6678308",
+      "title": "Unraveling a Podcast Mystery in Lake Stevens, Washington + What Happened To Apple Podcasts?",
+      "publishedAt": "2020-12-04T05:00:00.000Z",
+      "passages": 62,
+      "words": 7496,
+      "textHash": "e283b6f9113d2db710aedc83ede342853842bec8"
+    },
+    {
+      "id": "buzzcast-04b181070e2f",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-6459772",
+      "title": "How Many Downloads Does the Average Podcast Get in 7 Days? (feat. Tom Buck)",
+      "publishedAt": "2020-11-20T05:00:00.000Z",
+      "passages": 90,
+      "words": 11131,
+      "textHash": "6d5a2a86a32833d317efedbd8e336c03b3749609"
+    },
+    {
+      "id": "buzzcast-46c43dcfe4d7",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-6240346",
+      "title": "2021 Podcast Predictions + Visual Soundbites Just Got a Whole Lot Better",
+      "publishedAt": "2020-11-06T05:00:00.000Z",
+      "passages": 79,
+      "words": 11697,
+      "textHash": "7339b5896a95431ac824727bcc9f0673a2f6338a"
+    },
+    {
+      "id": "buzzcast-5aa6cf30b0f7",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-6018481",
+      "title": "The Future of Podcasting with Adam Curry",
+      "publishedAt": "2020-10-23T04:00:00.000Z",
+      "passages": 75,
+      "words": 10921,
+      "textHash": "e6ac133ad268a1fb7eedf11bade6034a8e2bf31d"
+    },
+    {
+      "id": "buzzcast-4ad8863a1b9d",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-5808511",
+      "title": "Buzzcast Q&A - Fan Question Edition",
+      "publishedAt": "2020-10-09T04:00:00.000Z",
+      "passages": 81,
+      "words": 10984,
+      "textHash": "c734e6c7f75cd5fe1c69b9e4a8e10e1c3e96454c"
+    },
+    {
+      "id": "buzzcast-d7d567b531c6",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-5588461",
+      "title": "Podcasters React to \"The Social Dilemma\" + IAB Certified Stats ",
+      "publishedAt": "2020-09-25T04:00:00.000Z",
+      "passages": 73,
+      "words": 9148,
+      "textHash": "2097e99ac52ce03cbfe811edbd789d822a1c305f"
+    },
+    {
+      "id": "buzzcast-7803a649dfa3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-5385706",
+      "title": "Amazon Podcasts Update + Podcasting's First Open Source Directory",
+      "publishedAt": "2020-09-11T04:00:00.000Z",
+      "passages": 95,
+      "words": 8765,
+      "textHash": "2c1ff76a3764d8ca8b5817d4911ad06b7c38fde3"
+    },
+    {
+      "id": "buzzcast-3443fd0cfeb8",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-5176126",
+      "title": "Find Out If You're In The Top 50% Of Buzzsprout Podcasts",
+      "publishedAt": "2020-08-28T04:00:00.000Z",
+      "passages": 69,
+      "words": 8606,
+      "textHash": "cc2d027be07c74e3442bcaf3496ed7829e067f91"
+    },
+    {
+      "id": "buzzcast-2de70a951b78",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-4984454",
+      "title": "Spotify Finally Fixed Your Show Notes + Buzzsprout's Custom Brand Mentions",
+      "publishedAt": "2020-08-14T04:00:00.000Z",
+      "passages": 73,
+      "words": 9265,
+      "textHash": "4ff3cb0a9e09e94f178eaeca33bcde2cdacf665d"
+    },
+    {
+      "id": "buzzcast-c7291170aceb",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-4967336",
+      "title": "BONUS - 10 Things I Wish I Knew Before I Started a Podcast",
+      "publishedAt": "2020-08-13T04:00:00.000Z",
+      "passages": 11,
+      "words": 2458,
+      "textHash": "8e35d306d980566de60be44c8ec47115067f0194"
+    },
+    {
+      "id": "buzzcast-9e9a6f3004de",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-4782656",
+      "title": "3 Ways to Monetize Your Podcast Without a Massive Audience",
+      "publishedAt": "2020-07-31T04:00:00.000Z",
+      "passages": 34,
+      "words": 8201,
+      "textHash": "c2828cff47710a00c19578fa82238c2ece6c70ce"
+    },
+    {
+      "id": "buzzcast-6b8390523485",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-4598978",
+      "title": "Spotify Introduces Podcast Charts + Stitcher Sells For $325 Million",
+      "publishedAt": "2020-07-17T04:00:00.000Z",
+      "passages": 38,
+      "words": 7453,
+      "textHash": "da8fa8ae0f2206bc3b85f1f0552bcb9c054d83d3"
+    },
+    {
+      "id": "buzzcast-8ccadadd83d5",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-4419371",
+      "title": "India's Newest Podcast App + Magic Mastering Update!",
+      "publishedAt": "2020-07-03T04:00:00.000Z",
+      "passages": 45,
+      "words": 7357,
+      "textHash": "35694480efc4724aafd2388e15599d48f2087d99"
+    },
+    {
+      "id": "buzzcast-351b3bc354f0",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-4229729",
+      "title": "SiriusXM Buys A Podcast Host, Spotify Signs Kim Kardashian, and Ximalaya Threatens Chinese Podcasters",
+      "publishedAt": "2020-06-19T04:00:00.000Z",
+      "passages": 43,
+      "words": 8631,
+      "textHash": "f1b3976c446ab5f7392f136c687e8ebc537f79cc"
+    },
+    {
+      "id": "buzzcast-dae9168dbfe9",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-4048433",
+      "title": "Amazon Podcasts? + Buzzsprout's New Descript Integration",
+      "publishedAt": "2020-06-05T04:00:00.000Z",
+      "passages": 56,
+      "words": 10461,
+      "textHash": "48ffbdbaed68611ca5135557f804d7bc161e7d77"
+    },
+    {
+      "id": "buzzcast-bbb0f1016600",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-3860768",
+      "title": "Joe Rogan Moves To Spotify (And What It Means For Independent Podcasters)",
+      "publishedAt": "2020-05-22T04:00:00.000Z",
+      "passages": 33,
+      "words": 11012,
+      "textHash": "6e588d34f08f651f916774d58bb8b6c0127263a8"
+    },
+    {
+      "id": "buzzcast-2b85c0c5acb7",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-3662923",
+      "title": "Google Podcasts Manager + Alban Makes An Appearance On The \"Smart Passive Income\" Podcast",
+      "publishedAt": "2020-05-08T04:00:00.000Z",
+      "passages": 29,
+      "words": 7288,
+      "textHash": "e2d17f0f44657806a62b960050a93007bd5b5e01"
+    },
+    {
+      "id": "buzzcast-5632f58b0860",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-3132271",
+      "title": "How To Record Remote Podcast Interviews",
+      "publishedAt": "2020-03-27T04:00:00.000Z",
+      "passages": 93,
+      "words": 8209,
+      "textHash": "ca54df3b8b4aa27dda338a60f3b78abc3c5e83c4"
+    },
+    {
+      "id": "buzzcast-4aa83aaaf0a3",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1922519",
+      "title": "Uniform Cycle Recap + What File Format Should I Upload To Buzzsprout?",
+      "publishedAt": "2019-10-25T04:00:00.000Z",
+      "passages": 91,
+      "words": 8407,
+      "textHash": "6c966d80aa7e4e79469e1795a7574206606122de"
+    },
+    {
+      "id": "buzzcast-4abe9970d7d2",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1847272",
+      "title": "The Buzzsprout Affiliate Marketplace + Targeted Ads in Podcasting (Good or Bad?)",
+      "publishedAt": "2019-10-11T04:00:00.000Z",
+      "passages": 96,
+      "words": 8916,
+      "textHash": "6b692aabd4c764713aada5680d644eaba8962282"
+    },
+    {
+      "id": "buzzcast-c8d6ad28b065",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1772167",
+      "title": "Alban's Secret News + Why We Can't Measure Podcast Subscribers",
+      "publishedAt": "2019-09-27T04:00:00.000Z",
+      "passages": 96,
+      "words": 9029,
+      "textHash": "571b27176f537766e16662d07c34ac040ca4d6a0"
+    },
+    {
+      "id": "buzzcast-b42671e78833",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1692433",
+      "title": "The Best Podcast Microphones + Where Are My Spotify Stats?!?",
+      "publishedAt": "2019-09-13T04:00:00.000Z",
+      "passages": 89,
+      "words": 8073,
+      "textHash": "07fc927a77d593f65c94fc7306973cf2b398c1e3"
+    },
+    {
+      "id": "buzzcast-20423c65a3ce",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1590322",
+      "title": "Podcast Movement 2019, Work Cycle Tango, and Rookie Mistakes (feat. Kerry-Ann Reid-Brown)",
+      "publishedAt": "2019-08-23T05:00:00.000Z",
+      "passages": 84,
+      "words": 7838,
+      "textHash": "6c64b8ecee8aef329e5cd54ecfb5a24e1ccfadbd"
+    },
+    {
+      "id": "buzzcast-fe56b3e222c4",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1521649",
+      "title": "YouTube Podcast Case Study + How to Measure Success",
+      "publishedAt": "2019-08-09T05:00:00.000Z",
+      "passages": 82,
+      "words": 7562,
+      "textHash": "56a1e904c4c3dab3b97548d8e18ff77825533e56"
+    },
+    {
+      "id": "buzzcast-27d89a9875a6",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1428886",
+      "title": "Apple Original Podcasts, Remote Podcast Interviews, and Customer Support Q&A",
+      "publishedAt": "2019-07-19T05:00:00.000Z",
+      "passages": 79,
+      "words": 7146,
+      "textHash": "558a242e0be31c8c5768c5f30c8af5a4b5290159"
+    },
+    {
+      "id": "buzzcast-6efa6c36f818",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1338025",
+      "title": "Buzzsprout Sierra Update + Social Media Tips",
+      "publishedAt": "2019-07-05T05:00:00.000Z",
+      "passages": 82,
+      "words": 7397,
+      "textHash": "d4d148678a172b8903f10e3fa04617b1f02e2ac1"
+    },
+    {
+      "id": "buzzcast-655bc1584f55",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1351882",
+      "title": "Big Money and Spotify Concerns",
+      "publishedAt": "2019-07-04T05:00:00.000Z",
+      "passages": 74,
+      "words": 6739,
+      "textHash": "58282bc16c2ccc02522807d807f7e50f69d60922"
+    },
+    {
+      "id": "buzzcast-346009e8579c",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1309779",
+      "title": "What Makes a Good Podcast?",
+      "publishedAt": "2019-07-03T05:00:00.000Z",
+      "passages": 54,
+      "words": 10394,
+      "textHash": "e1699bbb586eb36a757dab7076ba6c77444d16a1"
+    },
+    {
+      "id": "buzzcast-3e05550e2624",
+      "feed": "buzzcast",
+      "episodeKey": "Buzzsprout-1245899",
+      "title": "Apple Podcasts News from WWDC",
+      "publishedAt": "2019-07-02T05:00:00.000Z",
+      "passages": 84,
+      "words": 7806,
+      "textHash": "1099d154a22827cd9210aa13a50cdb26016ddd02"
+    }
+  ]
+}

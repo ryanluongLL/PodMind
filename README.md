@@ -15,6 +15,7 @@ Learn English from real podcasts. PodMind turns episodes into timestamped transc
 * **Spaced repetition review** with SM-2 (the algorithm behind Anki), streaks, and a daily listening goal
 * **CEFR difficulty (A1 to C2)** for every transcribed episode, from readability and speaking speed
 * **Semantic search** across every transcript with pgvector
+* **A measured search benchmark** comparing a from-scratch BM25 engine, semantic search, and a hybrid of both (see below)
 * **Low cost by design.** Free publisher transcripts come first, paid transcription is the fallback, and a daily cap keeps the worst case bill fixed
 * **No account needed.** The podcast library is shared, and personal progress stays in the browser
 
@@ -47,15 +48,71 @@ Clicking a word does not call a language model. The meaning is chosen by classic
 
 Episode difficulty works the same way, without a model: the Flesch reading ease score of the transcript maps to a CEFR band, then speaking speed moves it one band easier (under 110 words per minute) or harder (over 165).
 
+## Search benchmark
+
+A learner who wants to hear a topic again rarely remembers the exact words that were said. They remember the idea. So the question this benchmark answers is: **how well does each kind of search find a passage from a paraphrased description of it, and what does it cost?**
+
+### The engines
+
+| Engine | How it works |
+|---|---|
+| **BM25** | Written from scratch in `src/search/`: a tokenizer, a Porter stemmer that passes every example in Porter's 1980 paper, an inverted index of posting lists in typed arrays, BM25 scoring (k1 = 1.2, b = 0.75), and a min heap that picks the top k in O(n log k) |
+| **BM25, no stemming** | The same engine with the stemmer off, to measure what stemming is worth |
+| **Semantic** | all-MiniLM-L6-v2 embeddings (384 dimensions), run locally with transformers.js. Exact cosine search over every passage, since 23,527 vectors is too few to need an approximate index |
+| **Hybrid** | Reciprocal Rank Fusion (Cormack et al., 2009, K = 60) of the BM25 and semantic top 50. It fuses ranks, not scores, so the two engines' very different score scales do not matter |
+
+### The data
+
+* **Corpus:** 399 episodes from two shows that publish their own transcripts (Podnews and Buzzcast), cut into **23,527 passages** of about 80 words, 2.4 million words in total. The episode list and a hash of each episode's text are pinned in `corpus-manifest.json`, so new episodes never change the results and an edited transcript is detected. The transcripts themselves are never committed, since they belong to the publishers.
+* **Queries:** 60, sampled with a fixed seed, 30 per show so the larger show cannot dominate. Passages that are mostly ad reads or repeated intros are skipped automatically: any 8 word run that appears in 5 or more episodes of a show counts as boilerplate. Each query describes its passage **in different words**, and a checker warns when a query copies more than 60% of its passage's words, since copied wording would unfairly favor keyword search.
+* **Relevance judgments:** a query usually has more than one right answer, so the top 5 results of BM25, semantic, and hybrid were pooled (676 passages) and each was judged, the method TREC uses. This added 69 relevant passages, about 2.1 per query.
+
+### Results
+
+Apple M1, Node 26, each query timed 5 times after a warm up.
+
+| Engine | Recall@10 | MRR@10 | Queries answered in top 10 | Recall@100 | p50 | p95 |
+|---|---|---|---|---|---|---|
+| BM25 | 0.320 | 0.307 | 27 of 60 | 0.491 | 0.11 ms | 0.34 ms |
+| BM25, no stemming | 0.252 | 0.226 | 25 of 60 | 0.388 | 0.05 ms | 0.17 ms |
+| Semantic | 0.284 | 0.298 | 28 of 60 | 0.529 | 11.6 ms | 12.3 ms |
+| **Hybrid (RRF)** | **0.425** | **0.331** | **35 of 60** | **0.617** | 11.9 ms | 12.5 ms |
+
+### What it shows
+
+1. **Hybrid search wins on every quality measure,** raising recall@10 from 0.32 to 0.43 and answering 35 queries instead of 27 or 28. Keyword and semantic search fail on different queries: semantic finds "hiding and finding containers outdoors" (a passage about geocaching), while BM25 finds exact names that the small embedding model blurs.
+2. **Semantic search reaches deeper but ranks less sharply.** It has the best recall@100 of the single engines (0.53), yet lower recall@10 than BM25. The right passage is often close, just outside the first page.
+3. **Meaning costs about 12 ms per query,** almost all of it running the model on the query. Comparing against all 23,527 passage vectors is the cheap part. BM25 answers in a third of a millisecond.
+4. **The answer key matters as much as the engines.** Before pooling, with one labeled passage per query, every engine scored about 0.17 recall@10. Most of those "misses" were good answers nobody had labeled.
+
+### Limits
+
+* **The stemming comparison is biased.** The no-stemming engine was not in the judging pool, so its unique results were never judged and count as wrong. The direction matches the unbiased strict run, where stemming raised recall@100 from 0.28 to 0.42, but the exact gap above should not be trusted.
+* **Pooling misses what no pooled engine found.** A relevant passage outside every engine's top 5 is still counted as not relevant, so all recall numbers are lower bounds.
+* **One judge, one pass.** Each passage was judged once, with no second judge to measure agreement.
+* **Two shows about one topic** (the podcast industry) and 60 queries. A difference of two or three queries between engines is within noise.
+
+### Running it
+
+The engine code is unit tested in CI. The benchmark itself runs locally, because the embedding model and its runtime are kept out of the npm workspaces so CI and the production build never download them.
+
+```bash
+npm install --prefix tools/embedder           # the local embedding model, once
+npm run bench:corpus --workspace server       # download transcripts, build the pinned corpus
+npm run bench:run --workspace server          # score every engine, write results.json
+```
+
+The first semantic run embeds every passage (about 15 minutes on an M1) and caches the vectors, so later runs start in under a second.
+
 ## Testing and CI
 
 Every pull request runs four required checks on GitHub Actions. Nothing merges into `main` unless all of them pass.
 
 | Check | What it covers |
 |---|---|
-| **Lint, types, unit tests, build** | ESLint, strict TypeScript for both apps, 179 unit tests (145 server, 34 web) with coverage limits, and production builds |
-| **Integration tests** | 60 tests that send real HTTP requests to the Express routes, backed by a fresh PostgreSQL 16 + pgvector database. DeepL, OpenAI, Groq, and Redis are replaced with fakes |
-| **End to end tests** | 12 Playwright tests in Chromium against a production build and the real API: onboarding, adding a podcast, word lookup, saving, review, the daily transcription limit, and persistence. All internet access is blocked, and DeepL and the RSS feed are local fakes |
+| **Lint, types, unit tests, build** | ESLint, strict TypeScript for both apps, 277 unit tests (238 server, 39 web) with coverage limits, and production builds |
+| **Integration tests** | 63 tests that send real HTTP requests to the Express routes, backed by a fresh PostgreSQL 16 + pgvector database. DeepL, OpenAI, Groq, and Redis are replaced with fakes |
+| **End to end tests** | 14 Playwright tests in Chromium against a production build and the real API: onboarding, adding and hiding podcasts, word lookup, saving, review, the daily transcription limit, and persistence. All internet access is blocked, and DeepL and the RSS feed are local fakes |
 | **Performance budgets** | API speed limits under load on a 200 podcast library, JavaScript size limits per page, and Lighthouse scores (performance and best practices at least 0.9, accessibility 1.0) |
 
 No test ever calls a paid API: transcription providers are replaced with fakes, and the browser tests run with paid transcription turned off.
@@ -71,6 +128,7 @@ The tests have caught real bugs: audio seeking that hung on suffix byte ranges, 
 | Data | PostgreSQL 16, pgvector (HNSW index), Redis |
 | Language | wink-nlp, WordNet 3.1, OpenSubtitles frequency list, DeepL |
 | Speech and search | Podcasting 2.0 transcripts, Groq Whisper Large v3 Turbo (OpenAI Whisper fallback), OpenAI embeddings |
+| Search benchmark | BM25 and Porter stemmer written from scratch, all-MiniLM-L6-v2 via transformers.js, Reciprocal Rank Fusion |
 | Testing | Vitest, Supertest, Playwright, autocannon, Lighthouse CI |
 | CI | GitHub Actions with a branch ruleset on `main` |
 
@@ -81,6 +139,8 @@ apps/
   server/                 Express API and transcription worker
     src/routes/           HTTP routes
     src/nlp/              Tagging, Lesk, example ranking, inflections
+    src/search/           BM25, Porter stemmer, top k heap, semantic and hybrid search
+    src/bench/            Search benchmark: corpus, queries, judging, metrics
     src/jobs/             BullMQ queue and transcription worker
     src/transcripts/      Feed transcript parsing (VTT, SRT, JSON) and download
     src/services/         Transcription providers, daily cap, DeepL, embeddings
@@ -95,6 +155,8 @@ apps/
     lib/                  API client, local storage store, player
     e2e/                  Playwright tests
     scripts/              JavaScript size check
+tools/
+  embedder/               Local embedding model for the benchmark (not an npm workspace)
 .github/workflows/ci.yml  CI pipeline
 docker-compose.yml        PostgreSQL + pgvector and Redis for local development
 ```
@@ -174,6 +236,12 @@ Run from the repo root.
 | `npm run perf:api` | API load test against its budgets |
 | `npm run perf:bundle` | JavaScript size per page, after a build |
 | `npm run perf:lighthouse` | Lighthouse scores for the main pages |
+| `npm run bench:corpus --workspace server` | Build the pinned benchmark corpus from the feeds |
+| `npm run bench:sample --workspace server` | Sample passages for new queries (seeded) |
+| `npm run bench:check --workspace server` | Validate the query set and flag copied wording |
+| `npm run bench:pool --workspace server` | Pool each engine's top results for judging |
+| `npm run bench:judge --workspace server` | Merge relevance judgments into the answer key |
+| `npm run bench:run --workspace server` | Score every engine and write `results.json` |
 
 ## About
 
